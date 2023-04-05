@@ -1,0 +1,660 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet href="file:///E|/MC-RP/pawno/xml/pawndoc.xsl" type="text/xsl"?>
+<doc source="E:\MC-RP\gamemodes\modules\server\house_inventory.pwn">
+	<assembly>
+		<name>house_inventory.pwn</name>
+	</assembly>
+	<members>
+
+		<!-- enumerations -->
+
+		<!-- constants -->
+		<member name="C:false" value="0">
+			<tagname value="bool"/>
+			<referrer name="ResetHouseInventory"/>
+			<referrer name="ResetGroupInventory"/>
+			<referrer name="HouseInventory_Count"/>
+			<referrer name="HouseInventory_Remove"/>
+			<referrer name="HouseInventory_Remove_2"/>
+		</member>
+		<member name="C:true" value="1">
+			<tagname value="bool"/>
+			<referrer name="OnHouseInventoryLoad"/>
+			<referrer name="sql_hinventory_update_quantity"/>
+			<referrer name="sql_hinventory_update_robbed"/>
+			<referrer name="sql_hinventory_update_mq"/>
+			<referrer name="sql_hinventory_remove_item"/>
+			<referrer name="HouseInventory_Add"/>
+			<referrer name="HouseInventory_GetItemID"/>
+			<referrer name="HouseInventory_GetItemModel"/>
+			<referrer name="HouseInventory_SetQuantity"/>
+			<referrer name="HouseInventory_Remove"/>
+			<referrer name="HouseInventory_Remove_2"/>
+			<referrer name="HouseInventory_Set"/>
+			<referrer name="store"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+
+		<!-- variables -->
+		<member name="F:__date">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__time">
+		</member>
+
+		<!-- functions -->
+		<member name="M:AC_GetPlayerAmmo" syntax="AC_GetPlayerAmmo()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+		</member>
+		<member name="M:ForbiddenWeap" syntax="ForbiddenWeap()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+		</member>
+		<member name="M:GetItemModel" syntax="GetItemModel()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:GetPlayerGroupRank" syntax="GetPlayerGroupRank()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+			<referrer name="load"/>
+		</member>
+		<member name="M:GetPlayerVirtualWorld" syntax="GetPlayerVirtualWorld()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+			<referrer name="load"/>
+			<referrer name="storage"/>
+			<referrer name="checkstorage"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:GetPlayerWeapon" syntax="GetPlayerWeapon()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+		</member>
+		<member name="M:GetWeapon" syntax="GetWeapon()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+		</member>
+		<member name="M:GiveWeaponToPlayer" syntax="GiveWeaponToPlayer()">
+			<stacksize value="1"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:GroupInventory_Add" syntax="GroupInventory_Add()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+		</member>
+		<member name="M:GroupInventory_Count" syntax="GroupInventory_Count()">
+			<stacksize value="1"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:GroupInventory_HasItem" syntax="GroupInventory_HasItem()">
+			<stacksize value="1"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:GroupInventory_Remove" syntax="GroupInventory_Remove()">
+			<stacksize value="1"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:HasPermission" syntax="HasPermission()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+			<referrer name="load"/>
+		</member>
+		<member name="M:HouseInventory_Add" syntax="HouseInventory_Add(houseid, item[], model, quantity)">
+			<stacksize value="6"/>
+			<referrer name="HouseInventory_Set"/>
+			<referrer name="store"/>
+			<dependency name="HouseInventory_GetFreeID"/>
+			<dependency name="HouseInventory_GetItemID"/>
+			<dependency name="sql_hinventory_update_mq"/>
+			<dependency name="sql_hinventory_update_quantity"/>
+			<dependency name="strlen"/>
+			<dependency name="strmid"/>
+			<dependency name="toupper"/>
+			<dependency name="true"/>
+			<param name="houseid">
+			</param>
+			<param name="item">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="model">
+			</param>
+			<param name="quantity">
+			</param>
+		</member>
+		<member name="M:HouseInventory_Count" syntax="HouseInventory_Count(houseid, item[])">
+			<stacksize value="6"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+			<dependency name="HouseInventory_GetItemID"/>
+			<dependency name="false"/>
+			<param name="houseid">
+			</param>
+			<param name="item">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:HouseInventory_GetFreeID" syntax="HouseInventory_GetFreeID(houseid)">
+			<stacksize value="4"/>
+			<referrer name="HouseInventory_Add"/>
+			<dependency name="HouseInventory_Items"/>
+			<param name="houseid">
+			</param>
+		</member>
+		<member name="M:HouseInventory_GetItemID" syntax="HouseInventory_GetItemID(houseid, item[])">
+			<stacksize value="5"/>
+			<referrer name="HouseInventory_Add"/>
+			<referrer name="HouseInventory_Count"/>
+			<referrer name="HouseInventory_HasItem"/>
+			<referrer name="HouseInventory_SetQuantity"/>
+			<referrer name="HouseInventory_Remove"/>
+			<referrer name="HouseInventory_Set"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+			<dependency name="strcmp"/>
+			<dependency name="true"/>
+			<param name="houseid">
+			</param>
+			<param name="item">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:HouseInventory_GetItemModel" syntax="HouseInventory_GetItemModel(houseid, item[])">
+			<stacksize value="5"/>
+			<dependency name="strcmp"/>
+			<dependency name="true"/>
+			<param name="houseid">
+			</param>
+			<param name="item">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:HouseInventory_HasItem" syntax="HouseInventory_HasItem(houseid, item[])">
+			<stacksize value="5"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+			<dependency name="HouseInventory_GetItemID"/>
+			<param name="houseid">
+			</param>
+			<param name="item">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:HouseInventory_Items" syntax="HouseInventory_Items(houseid)">
+			<stacksize value="3"/>
+			<referrer name="HouseInventory_GetFreeID"/>
+			<param name="houseid">
+			</param>
+		</member>
+		<member name="M:HouseInventory_Remove" syntax="HouseInventory_Remove(houseid, item[], quantity)">
+			<stacksize value="6"/>
+			<referrer name="HouseInventory_Set"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+			<dependency name="HouseInventory_GetItemID"/>
+			<dependency name="false"/>
+			<dependency name="sql_hinventory_remove_item"/>
+			<dependency name="sql_hinventory_update_quantity"/>
+			<dependency name="strlen"/>
+			<dependency name="strmid"/>
+			<dependency name="true"/>
+			<param name="houseid">
+			</param>
+			<param name="item">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="quantity">
+			</param>
+		</member>
+		<member name="M:HouseInventory_Remove_2" syntax="HouseInventory_Remove_2(houseid, itemid, quantity)">
+			<stacksize value="5"/>
+			<dependency name="false"/>
+			<dependency name="sql_hinventory_remove_item"/>
+			<dependency name="sql_hinventory_update_quantity"/>
+			<dependency name="strlen"/>
+			<dependency name="strmid"/>
+			<dependency name="true"/>
+			<param name="houseid">
+			</param>
+			<param name="itemid">
+			</param>
+			<param name="quantity">
+			</param>
+		</member>
+		<member name="M:HouseInventory_Set" syntax="HouseInventory_Set(houseid, item[], model, amount)">
+			<stacksize value="8"/>
+			<dependency name="HouseInventory_Add"/>
+			<dependency name="HouseInventory_GetItemID"/>
+			<dependency name="HouseInventory_Remove"/>
+			<dependency name="HouseInventory_SetQuantity"/>
+			<dependency name="true"/>
+			<param name="houseid">
+			</param>
+			<param name="item">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="model">
+			</param>
+			<param name="amount">
+			</param>
+		</member>
+		<member name="M:HouseInventory_SetQuantity" syntax="HouseInventory_SetQuantity(houseid, item[], quantity)">
+			<stacksize value="134"/>
+			<referrer name="HouseInventory_Set"/>
+			<dependency name="HouseInventory_GetItemID"/>
+			<dependency name="sql_hinventory_update_quantity"/>
+			<dependency name="true"/>
+			<param name="houseid">
+			</param>
+			<param name="item">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="quantity">
+			</param>
+		</member>
+		<member name="M:Inventory_Count" syntax="Inventory_Count()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+		</member>
+		<member name="M:Inventory_HasItem" syntax="Inventory_HasItem()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+		</member>
+		<member name="M:Inventory_Remove" syntax="Inventory_Remove()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+		</member>
+		<member name="M:IsPlayerInAnyVehicle" syntax="IsPlayerInAnyVehicle()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:IsPlayerInGroup" syntax="IsPlayerInGroup()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+			<referrer name="load"/>
+			<referrer name="storage"/>
+			<referrer name="checkstorage"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:IsPlayerOnLawDuty" syntax="IsPlayerOnLawDuty()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+			<referrer name="checkstorage"/>
+		</member>
+		<member name="M:IsStoreableWeapon" syntax="IsStoreableWeapon()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+		</member>
+		<member name="M:IsValidServerWeapon" syntax="IsValidServerWeapon()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+		</member>
+		<member name="M:LogSave" syntax="LogSave()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:OnHouseInventoryLoad" syntax="OnHouseInventoryLoad(houseid)">
+			<attribute name="public"/>
+			<stacksize value="137"/>
+			<dependency name="cache_get_data"/>
+			<dependency name="cache_get_field_content_int"/>
+			<dependency name="format"/>
+			<dependency name="mysql_pquery"/>
+			<dependency name="strlen"/>
+			<dependency name="strmid"/>
+			<dependency name="true"/>
+			<param name="houseid">
+			</param>
+		</member>
+		<member name="M:PlayerInventoryAdd" syntax="PlayerInventoryAdd()">
+			<stacksize value="1"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:PlayerName" syntax="PlayerName()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:RemovePlayerWeapon" syntax="RemovePlayerWeapon()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+		</member>
+		<member name="M:ResetGroupInventory" syntax="ResetGroupInventory(OrgID)">
+			<stacksize value="5"/>
+			<dependency name="false"/>
+			<dependency name="strlen"/>
+			<dependency name="strmid"/>
+			<param name="OrgID">
+			</param>
+		</member>
+		<member name="M:ResetHouseInventory" syntax="ResetHouseInventory(houseid)">
+			<stacksize value="5"/>
+			<dependency name="false"/>
+			<dependency name="strlen"/>
+			<dependency name="strmid"/>
+			<param name="houseid">
+			</param>
+		</member>
+		<member name="M:SCM" syntax="SCM()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:SPD" syntax="SPD()">
+			<stacksize value="1"/>
+			<referrer name="storage"/>
+			<referrer name="checkstorage"/>
+		</member>
+		<member name="M:SendErrorMessage" syntax="SendErrorMessage()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+			<referrer name="load"/>
+			<referrer name="storage"/>
+			<referrer name="checkstorage"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:SendUsageMessage" syntax="SendUsageMessage()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:SetWeaponAmmo" syntax="SetWeaponAmmo()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+		</member>
+		<member name="M:cache_get_data" syntax="cache_get_data()">
+			<stacksize value="1"/>
+			<referrer name="OnHouseInventoryLoad"/>
+		</member>
+		<member name="M:cache_get_field_content_int" syntax="cache_get_field_content_int()">
+			<stacksize value="1"/>
+			<referrer name="OnHouseInventoryLoad"/>
+		</member>
+		<member name="M:checkstorage" syntax="checkstorage(playerid, params[])">
+			<tagname value="CMD"/>
+			<stacksize value="3044"/>
+			<dependency name="GetPlayerVirtualWorld"/>
+			<dependency name="IsPlayerInGroup"/>
+			<dependency name="IsPlayerOnLawDuty"/>
+			<dependency name="SPD"/>
+			<dependency name="SendErrorMessage"/>
+			<dependency name="format"/>
+			<param name="playerid">
+			</param>
+			<param name="params">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:floatround" syntax="floatround()">
+			<stacksize value="1"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:format" syntax="format()">
+			<stacksize value="1"/>
+			<referrer name="OnHouseInventoryLoad"/>
+			<referrer name="store"/>
+			<referrer name="load"/>
+			<referrer name="storage"/>
+			<referrer name="checkstorage"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:gettime" syntax="gettime()">
+			<stacksize value="1"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:load" syntax="load(playerid, params[])">
+			<tagname value="CMD"/>
+			<stacksize value="44"/>
+			<dependency name="GetItemModel"/>
+			<dependency name="GetPlayerGroupRank"/>
+			<dependency name="GetPlayerVirtualWorld"/>
+			<dependency name="GiveWeaponToPlayer"/>
+			<dependency name="GroupInventory_Count"/>
+			<dependency name="GroupInventory_HasItem"/>
+			<dependency name="GroupInventory_Remove"/>
+			<dependency name="HasPermission"/>
+			<dependency name="HouseInventory_Count"/>
+			<dependency name="HouseInventory_GetItemID"/>
+			<dependency name="HouseInventory_HasItem"/>
+			<dependency name="HouseInventory_Remove"/>
+			<dependency name="IsPlayerInAnyVehicle"/>
+			<dependency name="IsPlayerInGroup"/>
+			<dependency name="LogSave"/>
+			<dependency name="PlayerInventoryAdd"/>
+			<dependency name="PlayerName"/>
+			<dependency name="SCM"/>
+			<dependency name="SendErrorMessage"/>
+			<dependency name="SendUsageMessage"/>
+			<dependency name="floatround"/>
+			<dependency name="format"/>
+			<dependency name="gettime"/>
+			<dependency name="sql_hinventory_update_robbed"/>
+			<dependency name="sscanf"/>
+			<dependency name="strfind"/>
+			<dependency name="toupper"/>
+			<dependency name="true"/>
+			<param name="playerid">
+			</param>
+			<param name="params">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:mysql_format" syntax="mysql_format()">
+			<stacksize value="1"/>
+			<referrer name="sql_hinventory_update_quantity"/>
+			<referrer name="sql_hinventory_update_robbed"/>
+			<referrer name="sql_hinventory_update_mq"/>
+			<referrer name="sql_hinventory_remove_item"/>
+		</member>
+		<member name="M:mysql_pquery" syntax="mysql_pquery()">
+			<stacksize value="1"/>
+			<referrer name="OnHouseInventoryLoad"/>
+			<referrer name="sql_hinventory_update_mq"/>
+		</member>
+		<member name="M:mysql_tquery" syntax="mysql_tquery()">
+			<stacksize value="1"/>
+			<referrer name="sql_hinventory_update_quantity"/>
+			<referrer name="sql_hinventory_update_robbed"/>
+			<referrer name="sql_hinventory_remove_item"/>
+		</member>
+		<member name="M:seizestorage" syntax="seizestorage(playerid, params[])">
+			<tagname value="CMD"/>
+			<stacksize value="44"/>
+			<dependency name="GetItemModel"/>
+			<dependency name="GetPlayerVirtualWorld"/>
+			<dependency name="GiveWeaponToPlayer"/>
+			<dependency name="GroupInventory_Count"/>
+			<dependency name="GroupInventory_HasItem"/>
+			<dependency name="GroupInventory_Remove"/>
+			<dependency name="HouseInventory_Count"/>
+			<dependency name="HouseInventory_GetItemID"/>
+			<dependency name="HouseInventory_HasItem"/>
+			<dependency name="HouseInventory_Remove"/>
+			<dependency name="IsPlayerInAnyVehicle"/>
+			<dependency name="IsPlayerInGroup"/>
+			<dependency name="LogSave"/>
+			<dependency name="PlayerInventoryAdd"/>
+			<dependency name="PlayerName"/>
+			<dependency name="SCM"/>
+			<dependency name="SendErrorMessage"/>
+			<dependency name="SendUsageMessage"/>
+			<dependency name="floatround"/>
+			<dependency name="format"/>
+			<dependency name="gettime"/>
+			<dependency name="sql_hinventory_update_robbed"/>
+			<dependency name="sscanf"/>
+			<dependency name="strfind"/>
+			<dependency name="toupper"/>
+			<dependency name="true"/>
+			<param name="playerid">
+			</param>
+			<param name="params">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:sql_hinventory_remove_item" syntax="sql_hinventory_remove_item(houseid, itemid)">
+			<stacksize value="266"/>
+			<referrer name="HouseInventory_Remove"/>
+			<referrer name="HouseInventory_Remove_2"/>
+			<dependency name="mysql_format"/>
+			<dependency name="mysql_tquery"/>
+			<dependency name="true"/>
+			<param name="houseid">
+			</param>
+			<param name="itemid">
+			</param>
+		</member>
+		<member name="M:sql_hinventory_update_mq" syntax="sql_hinventory_update_mq(houseid, itemid)">
+			<stacksize value="265"/>
+			<referrer name="HouseInventory_Add"/>
+			<dependency name="mysql_format"/>
+			<dependency name="mysql_pquery"/>
+			<dependency name="true"/>
+			<param name="houseid">
+			</param>
+			<param name="itemid">
+			</param>
+		</member>
+		<member name="M:sql_hinventory_update_quantity" syntax="sql_hinventory_update_quantity(houseid, itemid)">
+			<stacksize value="265"/>
+			<referrer name="HouseInventory_Add"/>
+			<referrer name="HouseInventory_SetQuantity"/>
+			<referrer name="HouseInventory_Remove"/>
+			<referrer name="HouseInventory_Remove_2"/>
+			<dependency name="mysql_format"/>
+			<dependency name="mysql_tquery"/>
+			<dependency name="true"/>
+			<param name="houseid">
+			</param>
+			<param name="itemid">
+			</param>
+		</member>
+		<member name="M:sql_hinventory_update_robbed" syntax="sql_hinventory_update_robbed(houseid, itemid)">
+			<stacksize value="265"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+			<dependency name="mysql_format"/>
+			<dependency name="mysql_tquery"/>
+			<dependency name="true"/>
+			<param name="houseid">
+			</param>
+			<param name="itemid">
+			</param>
+		</member>
+		<member name="M:sscanf" syntax="sscanf()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:storage" syntax="storage(playerid, params[])">
+			<tagname value="CMD"/>
+			<stacksize value="3044"/>
+			<dependency name="GetPlayerVirtualWorld"/>
+			<dependency name="IsPlayerInGroup"/>
+			<dependency name="SPD"/>
+			<dependency name="SendErrorMessage"/>
+			<dependency name="format"/>
+			<param name="playerid">
+			</param>
+			<param name="params">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:store" syntax="store(playerid, params[])">
+			<tagname value="CMD"/>
+			<stacksize value="43"/>
+			<dependency name="AC_GetPlayerAmmo"/>
+			<dependency name="ForbiddenWeap"/>
+			<dependency name="GetItemModel"/>
+			<dependency name="GetPlayerGroupRank"/>
+			<dependency name="GetPlayerVirtualWorld"/>
+			<dependency name="GetPlayerWeapon"/>
+			<dependency name="GetWeapon"/>
+			<dependency name="GroupInventory_Add"/>
+			<dependency name="HasPermission"/>
+			<dependency name="HouseInventory_Add"/>
+			<dependency name="Inventory_Count"/>
+			<dependency name="Inventory_HasItem"/>
+			<dependency name="Inventory_Remove"/>
+			<dependency name="IsPlayerInAnyVehicle"/>
+			<dependency name="IsPlayerInGroup"/>
+			<dependency name="IsPlayerOnLawDuty"/>
+			<dependency name="IsStoreableWeapon"/>
+			<dependency name="IsValidServerWeapon"/>
+			<dependency name="LogSave"/>
+			<dependency name="PlayerName"/>
+			<dependency name="RemovePlayerWeapon"/>
+			<dependency name="SCM"/>
+			<dependency name="SendErrorMessage"/>
+			<dependency name="SendUsageMessage"/>
+			<dependency name="SetWeaponAmmo"/>
+			<dependency name="format"/>
+			<dependency name="sscanf"/>
+			<dependency name="strfind"/>
+			<dependency name="toupper"/>
+			<dependency name="true"/>
+			<param name="playerid">
+			</param>
+			<param name="params">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:strcmp" syntax="strcmp()">
+			<stacksize value="1"/>
+			<referrer name="HouseInventory_GetItemID"/>
+			<referrer name="HouseInventory_GetItemModel"/>
+		</member>
+		<member name="M:strfind" syntax="strfind()">
+			<stacksize value="1"/>
+			<referrer name="store"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+		<member name="M:strlen" syntax="strlen()">
+			<stacksize value="1"/>
+			<referrer name="OnHouseInventoryLoad"/>
+			<referrer name="ResetHouseInventory"/>
+			<referrer name="ResetGroupInventory"/>
+			<referrer name="HouseInventory_Add"/>
+			<referrer name="HouseInventory_Remove"/>
+			<referrer name="HouseInventory_Remove_2"/>
+		</member>
+		<member name="M:strmid" syntax="strmid()">
+			<stacksize value="1"/>
+			<referrer name="OnHouseInventoryLoad"/>
+			<referrer name="ResetHouseInventory"/>
+			<referrer name="ResetGroupInventory"/>
+			<referrer name="HouseInventory_Add"/>
+			<referrer name="HouseInventory_Remove"/>
+			<referrer name="HouseInventory_Remove_2"/>
+		</member>
+		<member name="M:toupper" syntax="toupper()">
+			<stacksize value="1"/>
+			<referrer name="HouseInventory_Add"/>
+			<referrer name="store"/>
+			<referrer name="load"/>
+			<referrer name="seizestorage"/>
+		</member>
+
+	</members>
+</doc>

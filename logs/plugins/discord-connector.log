@@ -1,0 +1,8 @@
+[03/26/23 15:45:01] [ERROR] Discord terminated websocket connection; reason: Disallowed intent(s). (4014)
+[03/26/23 15:45:01] [ERROR] Can't write to Discord websocket gateway: Operation canceled (125)
+[03/26/23 15:45:23] [ERROR] Discord terminated websocket connection; reason: Disallowed intent(s). (4014)
+[03/26/23 15:45:23] [ERROR] Can't write to Discord websocket gateway: Operation canceled (125)
+[03/26/23 15:46:55] [ERROR] Discord terminated websocket connection; reason: Disallowed intent(s). (4014)
+[03/26/23 15:46:55] [ERROR] Can't write to Discord websocket gateway: Operation canceled (125)
+[03/26/23 15:47:17] [ERROR] Discord terminated websocket connection; reason: Disallowed intent(s). (4014)
+[03/26/23 15:47:17] [ERROR] Can't write to Discord websocket gateway: Operation canceled (125)

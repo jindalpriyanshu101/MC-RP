@@ -1,0 +1,2273 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet href="file:///E|/SAMP Scripts/Mumbai Roleplay/port_8970/pawno/xml/pawndoc.xsl" type="text/xsl"?>
+<doc source="E:\SAMP Scripts\Mumbai Roleplay\port_8970\filterscripts\B-Discord.pwn">
+	<assembly>
+		<name>B-Discord.pwn</name>
+	</assembly>
+	<members>
+
+		<!-- enumerations -->
+
+		<!-- constants -->
+		<member name="C:DCMD_TOTAL_CMD_SIZE" value="256">
+			<referrer name="DCC_OnMessageCreate"/>
+		</member>
+		<member name="C:cellmax" value="2147483647">
+			<referrer name="operator!(Float:)"/>
+		</member>
+		<member name="C:cellmin" value="-2147483648">
+			<referrer name="operator-(Float:)"/>
+		</member>
+		<member name="C:false" value="0">
+			<tagname value="bool"/>
+			<referrer name="GetIPProxy"/>
+			<referrer name="sscanf_"/>
+			<referrer name="OnPlayerDisconnect"/>
+			<referrer name="DCC_OnMessageCreate"/>
+		</member>
+		<member name="C:true" value="1">
+			<tagname value="bool"/>
+			<referrer name="GetPlayerCountry"/>
+			<referrer name="GetPlayerISP"/>
+			<referrer name="GetPlayerCity"/>
+			<referrer name="GetIPCountry"/>
+			<referrer name="GetIPISP"/>
+			<referrer name="GetIPCity"/>
+			<referrer name="sscanf_"/>
+			<referrer name="DCC_OnMessageCreate"/>
+		</member>
+
+		<!-- variables -->
+		<member name="F:Bot@YSII_Ag">
+			<referrer name="OnPlayerConnect"/>
+			<referrer name="OnFilterScriptInit"/>
+			<referrer name="zcmd_OnGameModeInit"/>
+			<referrer name="Iter_OPDCInternal"/>
+		</member>
+		<member name="F:Bot@YSII_Cg">
+			<tagname value="_Y_ITER_C3"/>
+			<referrer name="OnPlayerConnect"/>
+			<referrer name="OnFilterScriptInit"/>
+			<referrer name="zcmd_OnGameModeInit"/>
+			<referrer name="Iter_OPDCInternal"/>
+		</member>
+		<member name="F:Character@YSII_Ag">
+			<referrer name="OnPlayerConnect"/>
+			<referrer name="OnFilterScriptInit"/>
+			<referrer name="zcmd_OnGameModeInit"/>
+			<referrer name="Iter_OPDCInternal"/>
+		</member>
+		<member name="F:Character@YSII_Cg">
+			<tagname value="_Y_ITER_C3"/>
+			<referrer name="OnPlayerConnect"/>
+			<referrer name="OnFilterScriptInit"/>
+			<referrer name="zcmd_OnGameModeInit"/>
+			<referrer name="Iter_OPDCInternal"/>
+		</member>
+		<member name="F:Command_Logs">
+			<tagname value="DCC_Channel"/>
+			<referrer name="Iter_OnFilterScriptInit"/>
+			<referrer name="Bosslogs"/>
+		</member>
+		<member name="F:Player@YSII_Ag">
+			<referrer name="OnPlayerConnect"/>
+			<referrer name="OnFilterScriptInit"/>
+			<referrer name="zcmd_OnGameModeInit"/>
+			<referrer name="Iter_OPDCInternal"/>
+			<referrer name="DCMD_players"/>
+		</member>
+		<member name="F:Player@YSII_Cg">
+			<tagname value="_Y_ITER_C3"/>
+			<referrer name="OnPlayerConnect"/>
+			<referrer name="OnFilterScriptInit"/>
+			<referrer name="zcmd_OnGameModeInit"/>
+			<referrer name="Iter_OPDCInternal"/>
+			<referrer name="DCMD_players"/>
+		</member>
+		<member name="F:Player_Chat">
+			<tagname value="DCC_Channel"/>
+			<referrer name="Iter_OnFilterScriptInit"/>
+		</member>
+		<member name="F:Player_Connect">
+			<tagname value="DCC_Channel"/>
+			<referrer name="Iter_OnFilterScriptInit"/>
+		</member>
+		<member name="F:Player_Disconnect">
+			<tagname value="DCC_Channel"/>
+			<referrer name="Iter_OnFilterScriptInit"/>
+		</member>
+		<member name="F:Server_Connect">
+			<tagname value="DCC_Channel"/>
+			<referrer name="Iter_OnFilterScriptInit"/>
+		</member>
+		<member name="F:YSI_g_sCallbacks">
+			<referrer name="OnPlayerConnect"/>
+			<referrer name="OnFilterScriptInit"/>
+			<referrer name="zcmd_OnGameModeInit"/>
+			<referrer name="OnPlayerDisconnect"/>
+		</member>
+		<member name="F:YSI_gsOnGameModeInit">
+			<referrer name="zcmd_OnGameModeInit"/>
+		</member>
+		<member name="F:YSI_gsOnPlayerConnect">
+			<referrer name="OnPlayerConnect"/>
+			<referrer name="OnFilterScriptInit"/>
+			<referrer name="zcmd_OnGameModeInit"/>
+		</member>
+		<member name="F:YSI_gsOnPlayerDisconnect">
+			<referrer name="OnFilterScriptInit"/>
+			<referrer name="zcmd_OnGameModeInit"/>
+			<referrer name="OnPlayerDisconnect"/>
+		</member>
+		<member name="F:YSI_gsSpecifier@">
+			<referrer name="OnFilterScriptInit"/>
+			<referrer name="zcmd_OnGameModeInit"/>
+		</member>
+		<member name="F:YSI_gsSpecifier@i">
+			<referrer name="OnPlayerConnect"/>
+			<referrer name="OnPlayerDisconnect"/>
+		</member>
+		<member name="F:__date">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__time">
+		</member>
+		<member name="F:_result">
+			<tagname value="DBResult"/>
+			<referrer name="GetIPCountry"/>
+			<referrer name="GetIPISP"/>
+			<referrer name="GetIPCity"/>
+			<referrer name="GetIPGMT"/>
+		</member>
+		<member name="F:g_DCMDMessageID">
+			<tagname value="DCC_Message"/>
+			<referrer name="DCMD_GetCommandMessageId"/>
+			<referrer name="DCC_OnMessageCreate"/>
+		</member>
+		<member name="F:g_iBackwardsCompat">
+			<referrer name="GetIPCountry"/>
+		</member>
+		<member name="F:geoip_city">
+			<tagname value="DB"/>
+			<referrer name="GetIPCity"/>
+			<referrer name="GetIPGMT"/>
+		</member>
+		<member name="F:geoip_db">
+			<tagname value="DB"/>
+			<referrer name="GetIPCountry"/>
+			<referrer name="GetIPISP"/>
+		</member>
+		<member name="F:zcmd_g_HasOPCE">
+			<tagname value="bool"/>
+			<referrer name="OnGameModeInit"/>
+			<referrer name="OnPlayerCommandText"/>
+		</member>
+		<member name="F:zcmd_g_HasOPCS">
+			<tagname value="bool"/>
+			<referrer name="OnGameModeInit"/>
+			<referrer name="OnPlayerCommandText"/>
+		</member>
+
+		<!-- functions -->
+		<member name="M:operator!(Float:)" syntax="operator!(Float:)(oper)">
+			<tagname value="bool"/>
+			<stacksize value="1"/>
+			<dependency name="cellmax"/>
+			<param name="oper">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator%(_:,Float:)" syntax="operator%(_:,Float:)(oper1, oper2)">
+			<stacksize value="1"/>
+			<param name="oper1">
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator%(Float:,_:)" syntax="operator%(Float:,_:)(oper1, oper2)">
+			<stacksize value="1"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+			</param>
+		</member>
+		<member name="M:operator%(Float:,Float:)" syntax="operator%(Float:,Float:)(oper1, oper2)">
+			<stacksize value="1"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator!=(Float:,_:)" syntax="operator!=(Float:,_:)(oper1, oper2)">
+			<tagname value="bool"/>
+			<stacksize value="4"/>
+			<dependency name="float"/>
+			<dependency name="floatcmp"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+			</param>
+		</member>
+		<member name="M:operator!=(Float:,Float:)" syntax="operator!=(Float:,Float:)(oper1, oper2)">
+			<tagname value="bool"/>
+			<stacksize value="4"/>
+			<dependency name="floatcmp"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator-(_:,Float:)" syntax="operator-(_:,Float:)(oper1, oper2)">
+			<tagname value="Float"/>
+			<stacksize value="4"/>
+			<dependency name="float"/>
+			<dependency name="floatsub"/>
+			<param name="oper1">
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator-(Float:,_:)" syntax="operator-(Float:,_:)(oper1, oper2)">
+			<tagname value="Float"/>
+			<stacksize value="4"/>
+			<dependency name="float"/>
+			<dependency name="floatsub"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+			</param>
+		</member>
+		<member name="M:operator+(Float:,_:)" syntax="operator+(Float:,_:)(oper1, oper2)">
+			<tagname value="Float"/>
+			<stacksize value="4"/>
+			<dependency name="float"/>
+			<dependency name="floatadd"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+			</param>
+		</member>
+		<member name="M:operator/(_:,Float:)" syntax="operator/(_:,Float:)(oper1, oper2)">
+			<tagname value="Float"/>
+			<stacksize value="4"/>
+			<dependency name="float"/>
+			<dependency name="floatdiv"/>
+			<param name="oper1">
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator/(Float:,_:)" syntax="operator/(Float:,_:)(oper1, oper2)">
+			<tagname value="Float"/>
+			<stacksize value="4"/>
+			<dependency name="float"/>
+			<dependency name="floatdiv"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+			</param>
+		</member>
+		<member name="M:operator*(Float:,_:)" syntax="operator*(Float:,_:)(oper1, oper2)">
+			<tagname value="Float"/>
+			<stacksize value="4"/>
+			<dependency name="float"/>
+			<dependency name="floatmul"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+			</param>
+		</member>
+		<member name="M:operator++(Float:)" syntax="operator++(Float:)(oper)">
+			<tagname value="Float"/>
+			<stacksize value="1"/>
+			<dependency name="operator+(Float:,Float:)"/>
+			<param name="oper">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator-(Float:)" syntax="operator-(Float:)(oper)">
+			<tagname value="Float"/>
+			<stacksize value="1"/>
+			<dependency name="cellmin"/>
+			<param name="oper">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator--(Float:)" syntax="operator--(Float:)(oper)">
+			<tagname value="Float"/>
+			<stacksize value="1"/>
+			<dependency name="operator-(Float:,Float:)"/>
+			<param name="oper">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator-(Float:,Float:)" syntax="operator-(Float:,Float:)(oper1, oper2)">
+			<tagname value="Float"/>
+			<attribute name="native"/>
+			<referrer name="operator--(Float:)"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator+(Float:,Float:)" syntax="operator+(Float:,Float:)(oper1, oper2)">
+			<tagname value="Float"/>
+			<attribute name="native"/>
+			<referrer name="operator++(Float:)"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:Float:operator=(_:)" syntax="Float:operator=(_:)(oper)">
+			<tagname value="Float"/>
+			<attribute name="native"/>
+			<referrer name="GetIPGMT"/>
+			<param name="oper">
+			</param>
+		</member>
+		<member name="M:operator==(Float:,Float:)" syntax="operator==(Float:,Float:)(oper1, oper2)">
+			<tagname value="bool"/>
+			<stacksize value="4"/>
+			<dependency name="floatcmp"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator==(Float:,_:)" syntax="operator==(Float:,_:)(oper1, oper2)">
+			<tagname value="bool"/>
+			<stacksize value="4"/>
+			<dependency name="float"/>
+			<dependency name="floatcmp"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+			</param>
+		</member>
+		<member name="M:operator&gt;(Float:,Float:)" syntax="operator&gt;(Float:,Float:)(oper1, oper2)">
+			<tagname value="bool"/>
+			<stacksize value="4"/>
+			<dependency name="floatcmp"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator&gt;(Float:,_:)" syntax="operator&gt;(Float:,_:)(oper1, oper2)">
+			<tagname value="bool"/>
+			<stacksize value="4"/>
+			<dependency name="float"/>
+			<dependency name="floatcmp"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+			</param>
+		</member>
+		<member name="M:operator&gt;(_:,Float:)" syntax="operator&gt;(_:,Float:)(oper1, oper2)">
+			<tagname value="bool"/>
+			<stacksize value="4"/>
+			<dependency name="float"/>
+			<dependency name="floatcmp"/>
+			<param name="oper1">
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator&gt;=(Float:,Float:)" syntax="operator&gt;=(Float:,Float:)(oper1, oper2)">
+			<tagname value="bool"/>
+			<stacksize value="4"/>
+			<dependency name="floatcmp"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator&gt;=(Float:,_:)" syntax="operator&gt;=(Float:,_:)(oper1, oper2)">
+			<tagname value="bool"/>
+			<stacksize value="4"/>
+			<dependency name="float"/>
+			<dependency name="floatcmp"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+			</param>
+		</member>
+		<member name="M:operator&gt;=(_:,Float:)" syntax="operator&gt;=(_:,Float:)(oper1, oper2)">
+			<tagname value="bool"/>
+			<stacksize value="4"/>
+			<dependency name="float"/>
+			<dependency name="floatcmp"/>
+			<param name="oper1">
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator&lt;(Float:,Float:)" syntax="operator&lt;(Float:,Float:)(oper1, oper2)">
+			<tagname value="bool"/>
+			<stacksize value="4"/>
+			<dependency name="floatcmp"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator&lt;(Float:,_:)" syntax="operator&lt;(Float:,_:)(oper1, oper2)">
+			<tagname value="bool"/>
+			<stacksize value="4"/>
+			<dependency name="float"/>
+			<dependency name="floatcmp"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+			</param>
+		</member>
+		<member name="M:operator&lt;(_:,Float:)" syntax="operator&lt;(_:,Float:)(oper1, oper2)">
+			<tagname value="bool"/>
+			<stacksize value="4"/>
+			<dependency name="float"/>
+			<dependency name="floatcmp"/>
+			<param name="oper1">
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator&lt;=(Float:,Float:)" syntax="operator&lt;=(Float:,Float:)(oper1, oper2)">
+			<tagname value="bool"/>
+			<stacksize value="4"/>
+			<dependency name="floatcmp"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:operator&lt;=(Float:,_:)" syntax="operator&lt;=(Float:,_:)(oper1, oper2)">
+			<tagname value="bool"/>
+			<stacksize value="4"/>
+			<dependency name="float"/>
+			<dependency name="floatcmp"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+			</param>
+		</member>
+		<member name="M:operator&lt;=(_:,Float:)" syntax="operator&lt;=(_:,Float:)(oper1, oper2)">
+			<tagname value="bool"/>
+			<stacksize value="4"/>
+			<dependency name="float"/>
+			<dependency name="floatcmp"/>
+			<param name="oper1">
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:@receivepacket" syntax="@receivepacket(packet[], size, source[])">
+			<attribute name="public"/>
+			<stacksize value="1"/>
+			<param name="packet">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="size">
+			</param>
+			<param name="source">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:@receivestring" syntax="@receivestring(message[], source[])">
+			<attribute name="public"/>
+			<stacksize value="1"/>
+			<param name="message">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="source">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:Bosslogs" syntax="Bosslogs(playerid, command[])">
+			<stacksize value="160"/>
+			<dependency name="Command_Logs"/>
+			<dependency name="DCC_SendChannelMessage"/>
+			<dependency name="GetPlayerName"/>
+			<dependency name="format"/>
+			<param name="playerid">
+			</param>
+			<param name="command">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:CallLocalFunction" syntax="CallLocalFunction(function[], format[], ...)">
+			<attribute name="native"/>
+			<referrer name="OnGameModeInit"/>
+			<referrer name="OnPlayerCommandText"/>
+			<referrer name="OnPlayerConnect"/>
+			<referrer name="OnFilterScriptInit"/>
+			<referrer name="zcmd_OnGameModeInit"/>
+			<referrer name="OnPlayerDisconnect"/>
+			<referrer name="DCC_OnMessageCreate"/>
+			<param name="function">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="format">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="...">
+				<paraminfo> {Float,_} </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_ClearBotActivity" syntax="DCC_ClearBotActivity()">
+			<stacksize value="3"/>
+			<dependency name="DCC_SetBotActivity"/>
+		</member>
+		<member name="M:DCC_ClearBotNickname" syntax="DCC_ClearBotNickname(guild)">
+			<stacksize value="4"/>
+			<dependency name="DCC_SetBotNickname"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_FindChannelById" syntax="DCC_FindChannelById(channel_id[])">
+			<tagname value="DCC_Channel"/>
+			<attribute name="native"/>
+			<referrer name="Iter_OnFilterScriptInit"/>
+			<param name="channel_id">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_GetMessageAuthor" syntax="DCC_GetMessageAuthor(message, &amp;author)">
+			<attribute name="native"/>
+			<referrer name="DCC_OnMessageCreate"/>
+			<param name="message">
+				<paraminfo>DCC_Message </paraminfo>
+			</param>
+			<param name="author">
+				<paraminfo>DCC_User &amp; </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_GetMessageChannel" syntax="DCC_GetMessageChannel(message, &amp;channel)">
+			<attribute name="native"/>
+			<referrer name="DCC_OnMessageCreate"/>
+			<param name="message">
+				<paraminfo>DCC_Message </paraminfo>
+			</param>
+			<param name="channel">
+				<paraminfo>DCC_Channel &amp; </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_GetMessageContent" syntax="DCC_GetMessageContent(message, dest[], max_size)">
+			<attribute name="native"/>
+			<referrer name="DCC_OnMessageCreate"/>
+			<param name="message">
+				<paraminfo>DCC_Message </paraminfo>
+			</param>
+			<param name="dest">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="max_size">
+			</param>
+		</member>
+		<member name="M:DCC_GetUserName" syntax="DCC_GetUserName(user, dest[], max_size)">
+			<attribute name="native"/>
+			<referrer name="DCMD_leaked"/>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+			<param name="dest">
+				<paraminfo> [33] </paraminfo>
+			</param>
+			<param name="max_size">
+			</param>
+		</member>
+		<member name="M:DCC_IsUserBot" syntax="DCC_IsUserBot(user, &amp;is_bot)">
+			<attribute name="native"/>
+			<referrer name="DCC_OnMessageCreate"/>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+			<param name="is_bot">
+				<paraminfo>bool &amp; </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnChannelCreate" syntax="DCC_OnChannelCreate(channel)">
+			<stacksize value="1"/>
+			<param name="channel">
+				<paraminfo>DCC_Channel </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnChannelDelete" syntax="DCC_OnChannelDelete(channel)">
+			<stacksize value="1"/>
+			<param name="channel">
+				<paraminfo>DCC_Channel </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnChannelUpdate" syntax="DCC_OnChannelUpdate(channel)">
+			<stacksize value="1"/>
+			<param name="channel">
+				<paraminfo>DCC_Channel </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildCreate" syntax="DCC_OnGuildCreate(guild)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildDelete" syntax="DCC_OnGuildDelete(guild)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildMemberAdd" syntax="DCC_OnGuildMemberAdd(guild, user)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildMemberRemove" syntax="DCC_OnGuildMemberRemove(guild, user)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildMemberUpdate" syntax="DCC_OnGuildMemberUpdate(guild, user)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildMemberVoiceUpdate" syntax="DCC_OnGuildMemberVoiceUpdate(guild, user, channel)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+			<param name="channel">
+				<paraminfo>DCC_Channel </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildRoleCreate" syntax="DCC_OnGuildRoleCreate(guild, role)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+			<param name="role">
+				<paraminfo>DCC_Role </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildRoleDelete" syntax="DCC_OnGuildRoleDelete(guild, role)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+			<param name="role">
+				<paraminfo>DCC_Role </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildRoleUpdate" syntax="DCC_OnGuildRoleUpdate(guild, role)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+			<param name="role">
+				<paraminfo>DCC_Role </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildUpdate" syntax="DCC_OnGuildUpdate(guild)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnMessageCreate" syntax="DCC_OnMessageCreate(message)">
+			<attribute name="public"/>
+			<stacksize value="269"/>
+			<dependency name="CallLocalFunction"/>
+			<dependency name="DCC_GetMessageAuthor"/>
+			<dependency name="DCC_GetMessageChannel"/>
+			<dependency name="DCC_GetMessageContent"/>
+			<dependency name="DCC_IsUserBot"/>
+			<dependency name="DCMD_TOTAL_CMD_SIZE"/>
+			<dependency name="false"/>
+			<dependency name="g_DCMDMessageID"/>
+			<dependency name="true"/>
+			<param name="message">
+				<paraminfo>DCC_Message </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnMessageDelete" syntax="DCC_OnMessageDelete(message)">
+			<stacksize value="1"/>
+			<param name="message">
+				<paraminfo>DCC_Message </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnMessageReaction" syntax="DCC_OnMessageReaction(message, reaction_user, emoji, reaction_type)">
+			<stacksize value="1"/>
+			<param name="message">
+				<paraminfo>DCC_Message </paraminfo>
+			</param>
+			<param name="reaction_user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+			<param name="emoji">
+				<paraminfo>DCC_Emoji </paraminfo>
+			</param>
+			<param name="reaction_type">
+				<paraminfo>DCC_MessageReactionType </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnUserUpdate" syntax="DCC_OnUserUpdate(user)">
+			<stacksize value="1"/>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_SendChannelMessage" syntax="DCC_SendChannelMessage(channel, message[], callback[], format[], ...)">
+			<attribute name="native"/>
+			<referrer name="Iter_OnFilterScriptInit"/>
+			<referrer name="DCMD_info"/>
+			<referrer name="Bosslogs"/>
+			<referrer name="DCMD_test"/>
+			<referrer name="DCMD_cmds"/>
+			<referrer name="DCMD_players"/>
+			<referrer name="DCMD_leaked"/>
+			<param name="channel">
+				<paraminfo>DCC_Channel </paraminfo>
+			</param>
+			<param name="message">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="callback">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="format">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="...">
+				<paraminfo> {Float,_} </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_SetBotActivity" syntax="DCC_SetBotActivity(name[])">
+			<attribute name="native"/>
+			<referrer name="DCC_ClearBotActivity"/>
+			<param name="name">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_SetBotNickname" syntax="DCC_SetBotNickname(guild, nickname[])">
+			<attribute name="native"/>
+			<referrer name="DCC_ClearBotNickname"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+			<param name="nickname">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCMD_GetCommandMessageId" syntax="DCMD_GetCommandMessageId()">
+			<tagname value="DCC_Message"/>
+			<stacksize value="1"/>
+			<dependency name="g_DCMDMessageID"/>
+		</member>
+		<member name="M:DCMD_cmds" syntax="DCMD_cmds(user, channel, params[])">
+			<attribute name="public"/>
+			<stacksize value="6"/>
+			<dependency name="DCC_SendChannelMessage"/>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+			<param name="channel">
+				<paraminfo>DCC_Channel </paraminfo>
+			</param>
+			<param name="params">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCMD_info" syntax="DCMD_info(user, channel, params[])">
+			<attribute name="public"/>
+			<stacksize value="6"/>
+			<dependency name="DCC_SendChannelMessage"/>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+			<param name="channel">
+				<paraminfo>DCC_Channel </paraminfo>
+			</param>
+			<param name="params">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCMD_leaked" syntax="DCMD_leaked(user, channel, params[])">
+			<attribute name="public"/>
+			<stacksize value="184"/>
+			<dependency name="DCC_GetUserName"/>
+			<dependency name="DCC_SendChannelMessage"/>
+			<dependency name="SendClientMessageToAll"/>
+			<dependency name="format"/>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+			<param name="channel">
+				<paraminfo>DCC_Channel </paraminfo>
+			</param>
+			<param name="params">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCMD_players" syntax="DCMD_players(user, channel, params[])">
+			<attribute name="public"/>
+			<stacksize value="37"/>
+			<dependency name="DCC_SendChannelMessage"/>
+			<dependency name="GetPlayerName"/>
+			<dependency name="IsPlayerConnected"/>
+			<dependency name="Player@YSII_Ag"/>
+			<dependency name="Player@YSII_Cg"/>
+			<dependency name="format"/>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+			<param name="channel">
+				<paraminfo>DCC_Channel </paraminfo>
+			</param>
+			<param name="params">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCMD_test" syntax="DCMD_test(user, channel, params[])">
+			<attribute name="public"/>
+			<stacksize value="6"/>
+			<dependency name="DCC_SendChannelMessage"/>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+			<param name="channel">
+				<paraminfo>DCC_Channel </paraminfo>
+			</param>
+			<param name="params">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:GetIPCity" syntax="GetIPCity(ip[], dest[], len)">
+			<stacksize value="599"/>
+			<referrer name="GetPlayerCity"/>
+			<dependency name="_result"/>
+			<dependency name="db_close"/>
+			<dependency name="db_free_result"/>
+			<dependency name="db_get_field_assoc"/>
+			<dependency name="db_num_rows"/>
+			<dependency name="db_open"/>
+			<dependency name="db_query"/>
+			<dependency name="format"/>
+			<dependency name="geoip_city"/>
+			<dependency name="ip2long"/>
+			<dependency name="strlen"/>
+			<dependency name="true"/>
+			<param name="ip">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="dest">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="len">
+			</param>
+		</member>
+		<member name="M:GetIPCountry" syntax="GetIPCountry(ip[], dest[], len)">
+			<stacksize value="599"/>
+			<referrer name="GetPlayerCountry"/>
+			<dependency name="_result"/>
+			<dependency name="db_close"/>
+			<dependency name="db_free_result"/>
+			<dependency name="db_get_field_assoc"/>
+			<dependency name="db_num_rows"/>
+			<dependency name="db_open"/>
+			<dependency name="db_query"/>
+			<dependency name="format"/>
+			<dependency name="g_iBackwardsCompat"/>
+			<dependency name="geoip_db"/>
+			<dependency name="ip2long"/>
+			<dependency name="strlen"/>
+			<dependency name="true"/>
+			<param name="ip">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="dest">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="len">
+			</param>
+		</member>
+		<member name="M:GetIPGMT" syntax="GetIPGMT(ip[])">
+			<stacksize value="649"/>
+			<referrer name="GetPlayerGMT"/>
+			<dependency name="Float:operator=(_:)"/>
+			<dependency name="_result"/>
+			<dependency name="db_close"/>
+			<dependency name="db_free_result"/>
+			<dependency name="db_get_field_assoc"/>
+			<dependency name="db_num_rows"/>
+			<dependency name="db_open"/>
+			<dependency name="db_query"/>
+			<dependency name="floatround"/>
+			<dependency name="format"/>
+			<dependency name="geoip_city"/>
+			<dependency name="ip2long"/>
+			<dependency name="strlen"/>
+			<dependency name="strval"/>
+			<param name="ip">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:GetIPISP" syntax="GetIPISP(ip[], dest[], len)">
+			<stacksize value="599"/>
+			<referrer name="GetPlayerISP"/>
+			<dependency name="_result"/>
+			<dependency name="db_close"/>
+			<dependency name="db_free_result"/>
+			<dependency name="db_get_field_assoc"/>
+			<dependency name="db_num_rows"/>
+			<dependency name="db_open"/>
+			<dependency name="db_query"/>
+			<dependency name="format"/>
+			<dependency name="geoip_db"/>
+			<dependency name="ip2long"/>
+			<dependency name="strlen"/>
+			<dependency name="true"/>
+			<param name="ip">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="dest">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="len">
+			</param>
+		</member>
+		<member name="M:GetIPProxy" syntax="GetIPProxy(ip[])">
+			<stacksize value="1"/>
+			<referrer name="GetPlayerProxy"/>
+			<dependency name="false"/>
+			<param name="ip">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:GetPlayerCity" syntax="GetPlayerCity(playerid, string[], len)">
+			<stacksize value="30"/>
+			<dependency name="GetIPCity"/>
+			<dependency name="GetPlayerIp"/>
+			<dependency name="true"/>
+			<param name="playerid">
+			</param>
+			<param name="string">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="len">
+			</param>
+		</member>
+		<member name="M:GetPlayerCountry" syntax="GetPlayerCountry(playerid, string[], len)">
+			<stacksize value="30"/>
+			<dependency name="GetIPCountry"/>
+			<dependency name="GetPlayerIp"/>
+			<dependency name="true"/>
+			<param name="playerid">
+			</param>
+			<param name="string">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="len">
+			</param>
+		</member>
+		<member name="M:GetPlayerGMT" syntax="GetPlayerGMT(playerid)">
+			<stacksize value="29"/>
+			<dependency name="GetIPGMT"/>
+			<dependency name="GetPlayerIp"/>
+			<param name="playerid">
+			</param>
+		</member>
+		<member name="M:GetPlayerISP" syntax="GetPlayerISP(playerid, string[], len)">
+			<stacksize value="32"/>
+			<dependency name="GetIPISP"/>
+			<dependency name="GetPlayerIp"/>
+			<dependency name="sscanf_"/>
+			<dependency name="true"/>
+			<param name="playerid">
+			</param>
+			<param name="string">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="len">
+			</param>
+		</member>
+		<member name="M:GetPlayerIp" syntax="GetPlayerIp(playerid, name[], len)">
+			<attribute name="native"/>
+			<referrer name="GetPlayerCountry"/>
+			<referrer name="GetPlayerISP"/>
+			<referrer name="GetPlayerCity"/>
+			<referrer name="GetPlayerGMT"/>
+			<referrer name="GetPlayerProxy"/>
+			<param name="playerid">
+			</param>
+			<param name="name">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="len">
+			</param>
+		</member>
+		<member name="M:GetPlayerName" syntax="GetPlayerName(playerid, name[], len)">
+			<attribute name="native"/>
+			<referrer name="sscanf_"/>
+			<referrer name="Bosslogs"/>
+			<referrer name="DCMD_players"/>
+			<param name="playerid">
+			</param>
+			<param name="name">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="len">
+			</param>
+		</member>
+		<member name="M:GetPlayerProxy" syntax="GetPlayerProxy(playerid)">
+			<stacksize value="29"/>
+			<dependency name="GetIPProxy"/>
+			<dependency name="GetPlayerIp"/>
+			<param name="playerid">
+			</param>
+		</member>
+		<member name="M:IsPlayerConnected" syntax="IsPlayerConnected(playerid)">
+			<attribute name="native"/>
+			<referrer name="sscanf_"/>
+			<referrer name="OnFilterScriptInit"/>
+			<referrer name="zcmd_OnGameModeInit"/>
+			<referrer name="Iter_OPDCInternal"/>
+			<referrer name="DCMD_players"/>
+			<param name="playerid">
+			</param>
+		</member>
+		<member name="M:IsPlayerNPC" syntax="IsPlayerNPC(playerid)">
+			<attribute name="native"/>
+			<referrer name="OnPlayerConnect"/>
+			<referrer name="OnFilterScriptInit"/>
+			<referrer name="zcmd_OnGameModeInit"/>
+			<referrer name="Iter_OPDCInternal"/>
+			<param name="playerid">
+			</param>
+		</member>
+		<member name="M:Iter_AddInternal" syntax="Iter_AddInternal(&amp;count, array[], value, size)">
+			<stacksize value="3"/>
+			<referrer name="OnPlayerConnect"/>
+			<param name="count">
+				<paraminfo> &amp; </paraminfo>
+			</param>
+			<param name="array">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="value">
+			</param>
+			<param name="size">
+			</param>
+		</member>
+		<member name="M:Iter_ClearInternal" syntax="Iter_ClearInternal(&amp;count, array[], size)">
+			<stacksize value="3"/>
+			<referrer name="OnFilterScriptInit"/>
+			<referrer name="zcmd_OnGameModeInit"/>
+			<param name="count">
+				<paraminfo> &amp; </paraminfo>
+			</param>
+			<param name="array">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="size">
+			</param>
+		</member>
+		<member name="M:Iter_ContainsInternal" syntax="Iter_ContainsInternal(array[], value, size)">
+			<stacksize value="1"/>
+			<param name="array">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="value">
+			</param>
+			<param name="size">
+			</param>
+		</member>
+		<member name="M:Iter_FreeInternal" syntax="Iter_FreeInternal(array[], size)">
+			<stacksize value="2"/>
+			<param name="array">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="size">
+			</param>
+		</member>
+		<member name="M:Iter_InitInternal" syntax="Iter_InitInternal(arr[][], s0, s1)">
+			<stacksize value="4"/>
+			<param name="arr">
+				<paraminfo> [][] </paraminfo>
+			</param>
+			<param name="s0">
+			</param>
+			<param name="s1">
+			</param>
+		</member>
+		<member name="M:Iter_OPDCInternal" syntax="Iter_OPDCInternal(playerid)">
+			<attribute name="public"/>
+			<stacksize value="7"/>
+			<dependency name="Bot@YSII_Ag"/>
+			<dependency name="Bot@YSII_Cg"/>
+			<dependency name="Character@YSII_Ag"/>
+			<dependency name="Character@YSII_Cg"/>
+			<dependency name="IsPlayerConnected"/>
+			<dependency name="IsPlayerNPC"/>
+			<dependency name="Iter_RemoveInternal"/>
+			<dependency name="Player@YSII_Ag"/>
+			<dependency name="Player@YSII_Cg"/>
+			<param name="playerid">
+			</param>
+		</member>
+		<member name="M:Iter_OnFilterScriptInit" syntax="Iter_OnFilterScriptInit()">
+			<attribute name="public"/>
+			<stacksize value="134"/>
+			<dependency name="Command_Logs"/>
+			<dependency name="DCC_FindChannelById"/>
+			<dependency name="DCC_SendChannelMessage"/>
+			<dependency name="Player_Chat"/>
+			<dependency name="Player_Connect"/>
+			<dependency name="Player_Disconnect"/>
+			<dependency name="Server_Connect"/>
+			<dependency name="format"/>
+		</member>
+		<member name="M:Iter_OnGameModeInit" syntax="Iter_OnGameModeInit()">
+			<stacksize value="1"/>
+		</member>
+		<member name="M:Iter_OnPlayerConnect" syntax="Iter_OnPlayerConnect(playerid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+		</member>
+		<member name="M:Iter_OnPlayerDisconnect" syntax="Iter_OnPlayerDisconnect(playerid, reason)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="reason">
+			</param>
+		</member>
+		<member name="M:Iter_PrevInternal" syntax="Iter_PrevInternal(array[], size, slot)">
+			<stacksize value="2"/>
+			<param name="array">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="size">
+			</param>
+			<param name="slot">
+			</param>
+		</member>
+		<member name="M:Iter_RandomInternal" syntax="Iter_RandomInternal(count, array[], size)">
+			<stacksize value="4"/>
+			<dependency name="random"/>
+			<param name="count">
+			</param>
+			<param name="array">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="size">
+			</param>
+		</member>
+		<member name="M:Iter_RemoveInternal" syntax="Iter_RemoveInternal(&amp;count, array[], value, size)">
+			<stacksize value="9"/>
+			<referrer name="Iter_OPDCInternal"/>
+			<dependency name="Iter_SafeRemoveInternal"/>
+			<param name="count">
+				<paraminfo> &amp; </paraminfo>
+			</param>
+			<param name="array">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="value">
+			</param>
+			<param name="size">
+			</param>
+		</member>
+		<member name="M:Iter_SafeRemoveInternal" syntax="Iter_SafeRemoveInternal(&amp;count, array[], value, &amp;last, size)">
+			<stacksize value="2"/>
+			<referrer name="Iter_RemoveInternal"/>
+			<param name="count">
+				<paraminfo> &amp; </paraminfo>
+			</param>
+			<param name="array">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="value">
+			</param>
+			<param name="last">
+				<paraminfo> &amp; </paraminfo>
+			</param>
+			<param name="size">
+			</param>
+		</member>
+		<member name="M:OnActorStreamIn" syntax="OnActorStreamIn(actorid, forplayerid)">
+			<stacksize value="1"/>
+			<param name="actorid">
+			</param>
+			<param name="forplayerid">
+			</param>
+		</member>
+		<member name="M:OnActorStreamOut" syntax="OnActorStreamOut(actorid, forplayerid)">
+			<stacksize value="1"/>
+			<param name="actorid">
+			</param>
+			<param name="forplayerid">
+			</param>
+		</member>
+		<member name="M:OnDialogResponse" syntax="OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="dialogid">
+			</param>
+			<param name="response">
+			</param>
+			<param name="listitem">
+			</param>
+			<param name="inputtext">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:OnEnterExitModShop" syntax="OnEnterExitModShop(playerid, enterexit, interiorid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="enterexit">
+			</param>
+			<param name="interiorid">
+			</param>
+		</member>
+		<member name="M:OnFilterScriptExit" syntax="OnFilterScriptExit()">
+			<stacksize value="1"/>
+		</member>
+		<member name="M:OnFilterScriptInit" syntax="OnFilterScriptInit()">
+			<attribute name="public"/>
+			<stacksize value="7"/>
+			<dependency name="Bot@YSII_Ag"/>
+			<dependency name="Bot@YSII_Cg"/>
+			<dependency name="CallLocalFunction"/>
+			<dependency name="Character@YSII_Ag"/>
+			<dependency name="Character@YSII_Cg"/>
+			<dependency name="IsPlayerConnected"/>
+			<dependency name="IsPlayerNPC"/>
+			<dependency name="Iter_ClearInternal"/>
+			<dependency name="Player@YSII_Ag"/>
+			<dependency name="Player@YSII_Cg"/>
+			<dependency name="YSI_g_sCallbacks"/>
+			<dependency name="YSI_gsOnPlayerConnect"/>
+			<dependency name="YSI_gsOnPlayerDisconnect"/>
+			<dependency name="YSI_gsSpecifier@"/>
+			<dependency name="funcidx"/>
+		</member>
+		<member name="M:OnGameModeExit" syntax="OnGameModeExit()">
+			<stacksize value="1"/>
+		</member>
+		<member name="M:OnGameModeInit" syntax="OnGameModeInit()">
+			<attribute name="public"/>
+			<stacksize value="4"/>
+			<dependency name="CallLocalFunction"/>
+			<dependency name="funcidx"/>
+			<dependency name="zcmd_g_HasOPCE"/>
+			<dependency name="zcmd_g_HasOPCS"/>
+		</member>
+		<member name="M:OnIncomingConnection" syntax="OnIncomingConnection(playerid, ip_address[], port)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="ip_address">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="port">
+			</param>
+		</member>
+		<member name="M:OnObjectMoved" syntax="OnObjectMoved(objectid)">
+			<stacksize value="1"/>
+			<param name="objectid">
+			</param>
+		</member>
+		<member name="M:OnPlayerClickMap" syntax="OnPlayerClickMap(playerid, fX, fY, fZ)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="fX">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fY">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fZ">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:OnPlayerClickPlayer" syntax="OnPlayerClickPlayer(playerid, clickedplayerid, source)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="clickedplayerid">
+			</param>
+			<param name="source">
+			</param>
+		</member>
+		<member name="M:OnPlayerClickPlayerTextDraw" syntax="OnPlayerClickPlayerTextDraw(playerid, playertextid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="playertextid">
+				<paraminfo>PlayerText </paraminfo>
+			</param>
+		</member>
+		<member name="M:OnPlayerClickTextDraw" syntax="OnPlayerClickTextDraw(playerid, clickedid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="clickedid">
+				<paraminfo>Text </paraminfo>
+			</param>
+		</member>
+		<member name="M:OnPlayerCommandPerformed" syntax="OnPlayerCommandPerformed(playerid, cmdtext[], success)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="cmdtext">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="success">
+			</param>
+		</member>
+		<member name="M:OnPlayerCommandReceived" syntax="OnPlayerCommandReceived(playerid, cmdtext[])">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="cmdtext">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:OnPlayerCommandText" syntax="OnPlayerCommandText(playerid, cmdtext[])">
+			<attribute name="public"/>
+			<stacksize value="43"/>
+			<dependency name="CallLocalFunction"/>
+			<dependency name="format"/>
+			<dependency name="tolower"/>
+			<dependency name="zcmd_g_HasOPCE"/>
+			<dependency name="zcmd_g_HasOPCS"/>
+			<param name="playerid">
+			</param>
+			<param name="cmdtext">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:OnPlayerConnect" syntax="OnPlayerConnect(playerid)">
+			<attribute name="public"/>
+			<stacksize value="7"/>
+			<dependency name="Bot@YSII_Ag"/>
+			<dependency name="Bot@YSII_Cg"/>
+			<dependency name="CallLocalFunction"/>
+			<dependency name="Character@YSII_Ag"/>
+			<dependency name="Character@YSII_Cg"/>
+			<dependency name="IsPlayerNPC"/>
+			<dependency name="Iter_AddInternal"/>
+			<dependency name="Player@YSII_Ag"/>
+			<dependency name="Player@YSII_Cg"/>
+			<dependency name="YSI_g_sCallbacks"/>
+			<dependency name="YSI_gsOnPlayerConnect"/>
+			<dependency name="YSI_gsSpecifier@i"/>
+			<param name="playerid">
+			</param>
+		</member>
+		<member name="M:OnPlayerDeath" syntax="OnPlayerDeath(playerid, killerid, reason)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="killerid">
+			</param>
+			<param name="reason">
+			</param>
+		</member>
+		<member name="M:OnPlayerDisconnect" syntax="OnPlayerDisconnect(playerid, reason)">
+			<attribute name="public"/>
+			<stacksize value="7"/>
+			<dependency name="CallLocalFunction"/>
+			<dependency name="SetTimerEx"/>
+			<dependency name="YSI_g_sCallbacks"/>
+			<dependency name="YSI_gsOnPlayerDisconnect"/>
+			<dependency name="YSI_gsSpecifier@i"/>
+			<dependency name="false"/>
+			<param name="playerid">
+			</param>
+			<param name="reason">
+			</param>
+		</member>
+		<member name="M:OnPlayerEditAttachedObject" syntax="OnPlayerEditAttachedObject(playerid, response, index, modelid, boneid, fOffsetX, fOffsetY, fOffsetZ, fRotX, fRotY, fRotZ, fScaleX, fScaleY, fScaleZ)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="response">
+			</param>
+			<param name="index">
+			</param>
+			<param name="modelid">
+			</param>
+			<param name="boneid">
+			</param>
+			<param name="fOffsetX">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fOffsetY">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fOffsetZ">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fRotX">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fRotY">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fRotZ">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fScaleX">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fScaleY">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fScaleZ">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:OnPlayerEditObject" syntax="OnPlayerEditObject(playerid, playerobject, objectid, response, fX, fY, fZ, fRotX, fRotY, fRotZ)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="playerobject">
+			</param>
+			<param name="objectid">
+			</param>
+			<param name="response">
+			</param>
+			<param name="fX">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fY">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fZ">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fRotX">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fRotY">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fRotZ">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:OnPlayerEnterCheckpoint" syntax="OnPlayerEnterCheckpoint(playerid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+		</member>
+		<member name="M:OnPlayerEnterRaceCheckpoint" syntax="OnPlayerEnterRaceCheckpoint(playerid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+		</member>
+		<member name="M:OnPlayerEnterVehicle" syntax="OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="vehicleid">
+			</param>
+			<param name="ispassenger">
+			</param>
+		</member>
+		<member name="M:OnPlayerExitVehicle" syntax="OnPlayerExitVehicle(playerid, vehicleid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="vehicleid">
+			</param>
+		</member>
+		<member name="M:OnPlayerExitedMenu" syntax="OnPlayerExitedMenu(playerid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+		</member>
+		<member name="M:OnPlayerGiveDamage" syntax="OnPlayerGiveDamage(playerid, damagedid, amount, weaponid, bodypart)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="damagedid">
+			</param>
+			<param name="amount">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="weaponid">
+			</param>
+			<param name="bodypart">
+			</param>
+		</member>
+		<member name="M:OnPlayerGiveDamageActor" syntax="OnPlayerGiveDamageActor(playerid, damaged_actorid, amount, weaponid, bodypart)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="damaged_actorid">
+			</param>
+			<param name="amount">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="weaponid">
+			</param>
+			<param name="bodypart">
+			</param>
+		</member>
+		<member name="M:OnPlayerInteriorChange" syntax="OnPlayerInteriorChange(playerid, newinteriorid, oldinteriorid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="newinteriorid">
+			</param>
+			<param name="oldinteriorid">
+			</param>
+		</member>
+		<member name="M:OnPlayerKeyStateChange" syntax="OnPlayerKeyStateChange(playerid, newkeys, oldkeys)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="newkeys">
+			</param>
+			<param name="oldkeys">
+			</param>
+		</member>
+		<member name="M:OnPlayerLeaveCheckpoint" syntax="OnPlayerLeaveCheckpoint(playerid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+		</member>
+		<member name="M:OnPlayerLeaveRaceCheckpoint" syntax="OnPlayerLeaveRaceCheckpoint(playerid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+		</member>
+		<member name="M:OnPlayerObjectMoved" syntax="OnPlayerObjectMoved(playerid, objectid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="objectid">
+			</param>
+		</member>
+		<member name="M:OnPlayerPickUpPickup" syntax="OnPlayerPickUpPickup(playerid, pickupid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="pickupid">
+			</param>
+		</member>
+		<member name="M:OnPlayerRequestClass" syntax="OnPlayerRequestClass(playerid, classid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="classid">
+			</param>
+		</member>
+		<member name="M:OnPlayerRequestSpawn" syntax="OnPlayerRequestSpawn(playerid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+		</member>
+		<member name="M:OnPlayerSelectObject" syntax="OnPlayerSelectObject(playerid, type, objectid, modelid, fX, fY, fZ)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="type">
+			</param>
+			<param name="objectid">
+			</param>
+			<param name="modelid">
+			</param>
+			<param name="fX">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fY">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fZ">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:OnPlayerSelectedMenuRow" syntax="OnPlayerSelectedMenuRow(playerid, row)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="row">
+			</param>
+		</member>
+		<member name="M:OnPlayerSpawn" syntax="OnPlayerSpawn(playerid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+		</member>
+		<member name="M:OnPlayerStateChange" syntax="OnPlayerStateChange(playerid, newstate, oldstate)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="newstate">
+			</param>
+			<param name="oldstate">
+			</param>
+		</member>
+		<member name="M:OnPlayerStreamIn" syntax="OnPlayerStreamIn(playerid, forplayerid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="forplayerid">
+			</param>
+		</member>
+		<member name="M:OnPlayerStreamOut" syntax="OnPlayerStreamOut(playerid, forplayerid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="forplayerid">
+			</param>
+		</member>
+		<member name="M:OnPlayerTakeDamage" syntax="OnPlayerTakeDamage(playerid, issuerid, amount, weaponid, bodypart)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="issuerid">
+			</param>
+			<param name="amount">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="weaponid">
+			</param>
+			<param name="bodypart">
+			</param>
+		</member>
+		<member name="M:OnPlayerText" syntax="OnPlayerText(playerid, text[])">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="text">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:OnPlayerUpdate" syntax="OnPlayerUpdate(playerid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+		</member>
+		<member name="M:OnPlayerWeaponShot" syntax="OnPlayerWeaponShot(playerid, weaponid, hittype, hitid, fX, fY, fZ)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="weaponid">
+			</param>
+			<param name="hittype">
+			</param>
+			<param name="hitid">
+			</param>
+			<param name="fX">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fY">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="fZ">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:OnRconCommand" syntax="OnRconCommand(cmd[])">
+			<stacksize value="1"/>
+			<param name="cmd">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:OnRconLoginAttempt" syntax="OnRconLoginAttempt(ip[], password[], success)">
+			<stacksize value="1"/>
+			<param name="ip">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="password">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="success">
+			</param>
+		</member>
+		<member name="M:OnTrailerUpdate" syntax="OnTrailerUpdate(playerid, vehicleid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="vehicleid">
+			</param>
+		</member>
+		<member name="M:OnUnoccupiedVehicleUpdate" syntax="OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, new_x, new_y, new_z, vel_x, vel_y, vel_z)">
+			<stacksize value="1"/>
+			<param name="vehicleid">
+			</param>
+			<param name="playerid">
+			</param>
+			<param name="passenger_seat">
+			</param>
+			<param name="new_x">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="new_y">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="new_z">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="vel_x">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="vel_y">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="vel_z">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:OnVehicleDamageStatusUpdate" syntax="OnVehicleDamageStatusUpdate(vehicleid, playerid)">
+			<stacksize value="1"/>
+			<param name="vehicleid">
+			</param>
+			<param name="playerid">
+			</param>
+		</member>
+		<member name="M:OnVehicleDeath" syntax="OnVehicleDeath(vehicleid, killerid)">
+			<stacksize value="1"/>
+			<param name="vehicleid">
+			</param>
+			<param name="killerid">
+			</param>
+		</member>
+		<member name="M:OnVehicleMod" syntax="OnVehicleMod(playerid, vehicleid, componentid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="vehicleid">
+			</param>
+			<param name="componentid">
+			</param>
+		</member>
+		<member name="M:OnVehiclePaintjob" syntax="OnVehiclePaintjob(playerid, vehicleid, paintjobid)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="vehicleid">
+			</param>
+			<param name="paintjobid">
+			</param>
+		</member>
+		<member name="M:OnVehicleRespray" syntax="OnVehicleRespray(playerid, vehicleid, color1, color2)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="vehicleid">
+			</param>
+			<param name="color1">
+			</param>
+			<param name="color2">
+			</param>
+		</member>
+		<member name="M:OnVehicleSirenStateChange" syntax="OnVehicleSirenStateChange(playerid, vehicleid, newstate)">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="vehicleid">
+			</param>
+			<param name="newstate">
+			</param>
+		</member>
+		<member name="M:OnVehicleSpawn" syntax="OnVehicleSpawn(vehicleid)">
+			<stacksize value="1"/>
+			<param name="vehicleid">
+			</param>
+		</member>
+		<member name="M:OnVehicleStreamIn" syntax="OnVehicleStreamIn(vehicleid, forplayerid)">
+			<stacksize value="1"/>
+			<param name="vehicleid">
+			</param>
+			<param name="forplayerid">
+			</param>
+		</member>
+		<member name="M:OnVehicleStreamOut" syntax="OnVehicleStreamOut(vehicleid, forplayerid)">
+			<stacksize value="1"/>
+			<param name="vehicleid">
+			</param>
+			<param name="forplayerid">
+			</param>
+		</member>
+		<member name="M:SendClientMessageToAll" syntax="SendClientMessageToAll(color, message[])">
+			<attribute name="native"/>
+			<referrer name="DCMD_leaked"/>
+			<param name="color">
+			</param>
+			<param name="message">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:SetTimerEx" syntax="SetTimerEx(funcname[], interval, repeating, format[], ...)">
+			<attribute name="native"/>
+			<referrer name="OnPlayerDisconnect"/>
+			<param name="funcname">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="interval">
+			</param>
+			<param name="repeating">
+			</param>
+			<param name="format">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="...">
+				<paraminfo> {Float,_} </paraminfo>
+			</param>
+		</member>
+		<member name="M:db_close" syntax="db_close(db)">
+			<attribute name="native"/>
+			<referrer name="GetIPCountry"/>
+			<referrer name="GetIPISP"/>
+			<referrer name="GetIPCity"/>
+			<referrer name="GetIPGMT"/>
+			<param name="db">
+				<paraminfo>DB </paraminfo>
+			</param>
+		</member>
+		<member name="M:db_free_result" syntax="db_free_result(dbresult)">
+			<attribute name="native"/>
+			<referrer name="GetIPCountry"/>
+			<referrer name="GetIPISP"/>
+			<referrer name="GetIPCity"/>
+			<referrer name="GetIPGMT"/>
+			<param name="dbresult">
+				<paraminfo>DBResult </paraminfo>
+			</param>
+		</member>
+		<member name="M:db_get_field_assoc" syntax="db_get_field_assoc(dbresult, field[], result[], maxlength)">
+			<attribute name="native"/>
+			<referrer name="GetIPCountry"/>
+			<referrer name="GetIPISP"/>
+			<referrer name="GetIPCity"/>
+			<referrer name="GetIPGMT"/>
+			<param name="dbresult">
+				<paraminfo>DBResult </paraminfo>
+			</param>
+			<param name="field">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="result">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="maxlength">
+			</param>
+		</member>
+		<member name="M:db_num_rows" syntax="db_num_rows(dbresult)">
+			<attribute name="native"/>
+			<referrer name="GetIPCountry"/>
+			<referrer name="GetIPISP"/>
+			<referrer name="GetIPCity"/>
+			<referrer name="GetIPGMT"/>
+			<param name="dbresult">
+				<paraminfo>DBResult </paraminfo>
+			</param>
+		</member>
+		<member name="M:db_open" syntax="db_open(name[])">
+			<tagname value="DB"/>
+			<attribute name="native"/>
+			<referrer name="GetIPCountry"/>
+			<referrer name="GetIPISP"/>
+			<referrer name="GetIPCity"/>
+			<referrer name="GetIPGMT"/>
+			<param name="name">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:db_query" syntax="db_query(db, query[])">
+			<tagname value="DBResult"/>
+			<attribute name="native"/>
+			<referrer name="GetIPCountry"/>
+			<referrer name="GetIPISP"/>
+			<referrer name="GetIPCity"/>
+			<referrer name="GetIPGMT"/>
+			<param name="db">
+				<paraminfo>DB </paraminfo>
+			</param>
+			<param name="query">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:float" syntax="float(value)">
+			<tagname value="Float"/>
+			<attribute name="native"/>
+			<referrer name="operator*(Float:,_:)"/>
+			<referrer name="operator/(Float:,_:)"/>
+			<referrer name="operator/(_:,Float:)"/>
+			<referrer name="operator+(Float:,_:)"/>
+			<referrer name="operator-(Float:,_:)"/>
+			<referrer name="operator-(_:,Float:)"/>
+			<referrer name="operator==(Float:,_:)"/>
+			<referrer name="operator!=(Float:,_:)"/>
+			<referrer name="operator&gt;(Float:,_:)"/>
+			<referrer name="operator&gt;(_:,Float:)"/>
+			<referrer name="operator&gt;=(Float:,_:)"/>
+			<referrer name="operator&gt;=(_:,Float:)"/>
+			<referrer name="operator&lt;(Float:,_:)"/>
+			<referrer name="operator&lt;(_:,Float:)"/>
+			<referrer name="operator&lt;=(Float:,_:)"/>
+			<referrer name="operator&lt;=(_:,Float:)"/>
+			<param name="value">
+			</param>
+		</member>
+		<member name="M:floatadd" syntax="floatadd(oper1, oper2)">
+			<tagname value="Float"/>
+			<attribute name="native"/>
+			<referrer name="operator+(Float:,_:)"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:floatcmp" syntax="floatcmp(oper1, oper2)">
+			<attribute name="native"/>
+			<referrer name="operator==(Float:,Float:)"/>
+			<referrer name="operator==(Float:,_:)"/>
+			<referrer name="operator!=(Float:,Float:)"/>
+			<referrer name="operator!=(Float:,_:)"/>
+			<referrer name="operator&gt;(Float:,Float:)"/>
+			<referrer name="operator&gt;(Float:,_:)"/>
+			<referrer name="operator&gt;(_:,Float:)"/>
+			<referrer name="operator&gt;=(Float:,Float:)"/>
+			<referrer name="operator&gt;=(Float:,_:)"/>
+			<referrer name="operator&gt;=(_:,Float:)"/>
+			<referrer name="operator&lt;(Float:,Float:)"/>
+			<referrer name="operator&lt;(Float:,_:)"/>
+			<referrer name="operator&lt;(_:,Float:)"/>
+			<referrer name="operator&lt;=(Float:,Float:)"/>
+			<referrer name="operator&lt;=(Float:,_:)"/>
+			<referrer name="operator&lt;=(_:,Float:)"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:floatdiv" syntax="floatdiv(dividend, divisor)">
+			<tagname value="Float"/>
+			<attribute name="native"/>
+			<referrer name="operator/(Float:,_:)"/>
+			<referrer name="operator/(_:,Float:)"/>
+			<param name="dividend">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="divisor">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:floatmul" syntax="floatmul(oper1, oper2)">
+			<tagname value="Float"/>
+			<attribute name="native"/>
+			<referrer name="operator*(Float:,_:)"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:floatround" syntax="floatround(value, method)">
+			<attribute name="native"/>
+			<referrer name="GetIPGMT"/>
+			<param name="value">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="method">
+				<paraminfo>floatround_method </paraminfo>
+			</param>
+		</member>
+		<member name="M:floatstr" syntax="floatstr(string[])">
+			<tagname value="Float"/>
+			<attribute name="native"/>
+			<referrer name="sscanf_"/>
+			<param name="string">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:floatsub" syntax="floatsub(oper1, oper2)">
+			<tagname value="Float"/>
+			<attribute name="native"/>
+			<referrer name="operator-(Float:,_:)"/>
+			<referrer name="operator-(_:,Float:)"/>
+			<param name="oper1">
+				<paraminfo>Float </paraminfo>
+			</param>
+			<param name="oper2">
+				<paraminfo>Float </paraminfo>
+			</param>
+		</member>
+		<member name="M:format" syntax="format(output[], len, format[], ...)">
+			<attribute name="native"/>
+			<referrer name="GetIPCountry"/>
+			<referrer name="GetIPISP"/>
+			<referrer name="GetIPCity"/>
+			<referrer name="GetIPGMT"/>
+			<referrer name="ip2long"/>
+			<referrer name="OnPlayerCommandText"/>
+			<referrer name="Iter_OnFilterScriptInit"/>
+			<referrer name="Bosslogs"/>
+			<referrer name="DCMD_players"/>
+			<referrer name="DCMD_leaked"/>
+			<param name="output">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="len">
+			</param>
+			<param name="format">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="...">
+				<paraminfo> {Float,_} </paraminfo>
+			</param>
+		</member>
+		<member name="M:funcidx" syntax="funcidx(name[])">
+			<attribute name="native"/>
+			<referrer name="OnGameModeInit"/>
+			<referrer name="OnFilterScriptInit"/>
+			<referrer name="zcmd_OnGameModeInit"/>
+			<param name="name">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:ip2long" syntax="ip2long(ip[])">
+			<stacksize value="103"/>
+			<referrer name="GetIPCountry"/>
+			<referrer name="GetIPISP"/>
+			<referrer name="GetIPCity"/>
+			<referrer name="GetIPGMT"/>
+			<dependency name="format"/>
+			<dependency name="ip2long"/>
+			<dependency name="sscanf_"/>
+			<param name="ip">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:numargs" syntax="numargs()">
+			<attribute name="native"/>
+			<referrer name="sscanf_"/>
+		</member>
+		<member name="M:random" syntax="random(max)">
+			<attribute name="native"/>
+			<referrer name="Iter_RandomInternal"/>
+			<param name="max">
+			</param>
+		</member>
+		<member name="M:setarg" syntax="setarg(arg, index, value)">
+			<attribute name="native"/>
+			<referrer name="sscanf_"/>
+			<param name="arg">
+			</param>
+			<param name="index">
+			</param>
+			<param name="value">
+			</param>
+		</member>
+		<member name="M:sscanf_" syntax="sscanf_(string[], format[], ...)">
+			<stacksize value="40"/>
+			<referrer name="GetPlayerISP"/>
+			<referrer name="ip2long"/>
+			<dependency name="GetPlayerName"/>
+			<dependency name="IsPlayerConnected"/>
+			<dependency name="false"/>
+			<dependency name="floatstr"/>
+			<dependency name="numargs"/>
+			<dependency name="setarg"/>
+			<dependency name="strcmp"/>
+			<dependency name="strfind"/>
+			<dependency name="true"/>
+			<param name="string">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="format">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="...">
+				<paraminfo> {Float,_} </paraminfo>
+			</param>
+		</member>
+		<member name="M:strcmp" syntax="strcmp(string1[], string2[], ignorecase, length)">
+			<attribute name="native"/>
+			<referrer name="sscanf_"/>
+			<param name="string1">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="string2">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="ignorecase">
+				<paraminfo>bool </paraminfo>
+			</param>
+			<param name="length">
+			</param>
+		</member>
+		<member name="M:strfind" syntax="strfind(string[], sub[], ignorecase, pos)">
+			<attribute name="native"/>
+			<referrer name="sscanf_"/>
+			<param name="string">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="sub">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="ignorecase">
+				<paraminfo>bool </paraminfo>
+			</param>
+			<param name="pos">
+			</param>
+		</member>
+		<member name="M:strlen" syntax="strlen(string[])">
+			<attribute name="native"/>
+			<referrer name="GetIPCountry"/>
+			<referrer name="GetIPISP"/>
+			<referrer name="GetIPCity"/>
+			<referrer name="GetIPGMT"/>
+			<param name="string">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:strval" syntax="strval(string[])">
+			<attribute name="native"/>
+			<referrer name="GetIPGMT"/>
+			<param name="string">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:tolower" syntax="tolower(c)">
+			<attribute name="native"/>
+			<referrer name="OnPlayerCommandText"/>
+			<param name="c">
+			</param>
+		</member>
+		<member name="M:zcmd_OnGameModeInit" syntax="zcmd_OnGameModeInit()">
+			<attribute name="public"/>
+			<stacksize value="7"/>
+			<dependency name="Bot@YSII_Ag"/>
+			<dependency name="Bot@YSII_Cg"/>
+			<dependency name="CallLocalFunction"/>
+			<dependency name="Character@YSII_Ag"/>
+			<dependency name="Character@YSII_Cg"/>
+			<dependency name="IsPlayerConnected"/>
+			<dependency name="IsPlayerNPC"/>
+			<dependency name="Iter_ClearInternal"/>
+			<dependency name="Player@YSII_Ag"/>
+			<dependency name="Player@YSII_Cg"/>
+			<dependency name="YSI_g_sCallbacks"/>
+			<dependency name="YSI_gsOnGameModeInit"/>
+			<dependency name="YSI_gsOnPlayerConnect"/>
+			<dependency name="YSI_gsOnPlayerDisconnect"/>
+			<dependency name="YSI_gsSpecifier@"/>
+			<dependency name="funcidx"/>
+		</member>
+		<member name="M:zcmd_OnPlayerCommandText" syntax="zcmd_OnPlayerCommandText(playerid, cmdtext[])">
+			<stacksize value="1"/>
+			<param name="playerid">
+			</param>
+			<param name="cmdtext">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+
+	</members>
+</doc>

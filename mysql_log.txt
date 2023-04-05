@@ -1,0 +1,1753 @@
+[15:57:45 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:40:29 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_float - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_float - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_float - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_float - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_float - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_float - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_float - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_float - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_float - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:36 02/28/23] [ERROR] CMySQLResult::GetRowDataByName() - invalid row index ('0') (Query: "SELECT * FROM users WHERE p_name = 'Jay_Escobar' LIMIT 1")
+[16:44:36 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:50:38 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:00:51 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:18:05 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:21:16 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:22:49 02/28/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:51:52 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:54:24 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:05:34 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:25:36 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:36:36 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:39:02 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:39:26 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:39:52 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:41:13 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:49:31 03/01/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=1 WHERE `a_sql`=66 LIMIT 1")
+[07:53:35 03/01/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=2 WHERE `a_sql`=66 LIMIT 1")
+[07:54:11 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:21:04 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:10:54 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:20:29 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:28:55 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:37:18 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:39:54 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:41:39 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:42:06 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:43:38 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:47:10 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:47:12 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:04:16 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:11:35 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:17:07 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:31:17 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:58:01 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:05:09 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:09:52 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:28:35 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:10:59 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:15:24 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:19:50 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:21:33 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:22:03 03/01/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=1 WHERE `a_sql`=76 LIMIT 1")
+[12:22:45 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:38:58 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:14:11 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:21:29 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:22:22 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:24:15 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:32:06 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:38:05 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:38:52 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:41:33 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:46:11 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:48:27 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:48:45 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:01:45 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:07:33 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:10:11 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:34:07 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:40:42 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:04:48 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:05:59 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:25:35 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:33:14 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:35:30 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:36:23 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:48:05 03/01/23] [ERROR] cache_get_field_content_int - invalid datatype
+[04:42:45 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:45:54 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:46:44 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:28:38 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:34:07 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:47:14 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:54:51 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:55:11 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:07:02 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:08:39 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:20:22 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:27:13 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:36:24 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:38:56 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:40:22 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:41:08 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:51:26 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:52:06 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:26:01 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:37:43 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:40:52 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:56:26 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:33:19 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:46:33 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:54:11 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:32:24 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:42:33 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:17:55 03/02/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=1 WHERE `a_sql`=66 LIMIT 1")
+[15:21:53 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:24:02 03/02/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=2 WHERE `a_sql`=66 LIMIT 1")
+[15:34:24 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:36:06 03/02/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=3 WHERE `a_sql`=66 LIMIT 1")
+[15:39:33 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:48:21 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:52:59 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:57:00 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:01:22 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:02:24 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:05:32 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:06:21 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:07:13 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:09:57 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:18:32 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:27:35 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:38:03 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:57:03 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:58:36 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:05:16 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:13:45 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:18:36 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:18:53 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:35:47 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:40:50 03/02/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:14:05 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:22:45 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:16:04 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:55:53 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:04:10 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:07:03 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:07:20 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:22:09 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:48:44 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:53:14 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:20:43 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:21:53 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:26:24 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:47:47 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:53:11 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:01:53 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:02:51 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:04:27 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:37:57 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:40:11 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:44:03 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:46:42 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:50:37 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:10:30 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:13:05 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:15:29 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:22:27 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:29:47 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:33:33 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:41:01 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:41:16 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:58:58 03/03/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=1 WHERE `a_sql`=78 LIMIT 1")
+[12:08:18 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:18:49 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:23:37 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:25:07 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:32:41 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:35:01 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:35:43 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:42:23 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:46:28 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:49:43 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:49:52 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:53:08 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:53:22 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:54:36 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:55:05 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:55:54 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:57:06 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:57:59 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:59:08 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:00:37 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:02:46 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:04:26 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:07:42 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:12:35 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:22:03 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:23:15 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:24:39 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:24:53 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:27:47 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:31:23 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:32:02 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:34:23 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:39:34 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:40:00 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:40:27 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:07:25 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:39:50 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:45:07 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:50:31 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:51:33 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:18:03 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:26:02 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:37:54 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:28:17 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:58:25 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:19:51 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:28:43 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[22:52:22 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[22:54:28 03/03/23] [ERROR] cache_get_field_content_int - invalid datatype
+[03:45:35 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[03:57:47 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[04:35:36 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:02:48 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:08:57 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:13:01 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:15:53 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:23:38 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:26:03 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:30:06 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:32:24 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:34:17 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:34:51 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:34:59 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:36:44 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:37:38 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:39:58 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:43:34 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:50:09 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:53:35 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:57:14 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:22:03 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:29:38 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:31:39 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:56:53 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:12:20 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:27:34 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:37:12 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:38:44 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:10:56 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:38:28 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:42:47 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:50:41 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:53:38 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:01:50 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:01:52 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:04:16 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:06:44 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:17:28 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:20:51 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:21:08 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:22:35 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:24:00 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:26:00 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:36:02 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:16:54 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:21:56 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:31:46 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:46:18 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:46:58 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:59:08 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:44:09 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:04:44 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:09:24 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:51:04 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:55:22 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:22:39 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:24:35 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:26:16 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:28:53 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:31:50 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:36:05 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:40:22 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:42:55 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:43:56 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:45:54 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:52:20 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:58:04 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:00:22 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:08:10 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:08:27 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:16:21 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:20:14 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:22:08 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:23:49 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:28:27 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:31:37 03/04/23] [ERROR] cache_get_field_content_int - invalid datatype
+[03:00:24 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[03:11:32 03/05/23] [ERROR] CMySQLQuery::Execute[CheckPlayerOffVeh] - (error #1054) Unknown column 'users.vehicle_slots' in 'field list' (Query: "SELECT users.vehicle_slots, IFNULL(vehicles.veh_id, 0) AS `veh_id`, IFNULL(vehicles.v_model, 0) AS `v_model` FROM users LEFT JOIN vehicles ON users.user_id = vehicles.owner_sqlID WHERE users.p_name = 'Kevin_wines'")
+[03:11:54 03/05/23] [ERROR] CMySQLQuery::Execute[CheckPlayerOffVeh] - (error #1054) Unknown column 'users.vehicle_slots' in 'field list' (Query: "SELECT users.vehicle_slots, IFNULL(vehicles.veh_id, 0) AS `veh_id`, IFNULL(vehicles.v_model, 0) AS `v_model` FROM users LEFT JOIN vehicles ON users.user_id = vehicles.owner_sqlID WHERE users.p_name = 'Jim_Escobar'")
+[03:12:09 03/05/23] [ERROR] CMySQLQuery::Execute[CheckPlayerOffVeh] - (error #1054) Unknown column 'users.vehicle_slots' in 'field list' (Query: "SELECT users.vehicle_slots, IFNULL(vehicles.veh_id, 0) AS `veh_id`, IFNULL(vehicles.v_model, 0) AS `v_model` FROM users LEFT JOIN vehicles ON users.user_id = vehicles.owner_sqlID WHERE users.p_name = 'Arnold_Kerim'")
+[05:05:23 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:14:25 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:45:32 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:48:56 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:53:56 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:00:17 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:16:54 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:24:31 03/05/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=1 WHERE `a_sql`=76 LIMIT 1")
+[08:53:48 03/05/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=2 WHERE `a_sql`=76 LIMIT 1")
+[08:54:39 03/05/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=3 WHERE `a_sql`=76 LIMIT 1")
+[09:03:02 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:17:23 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:29:21 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:34:34 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:40:49 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:49:05 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:22:17 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:47:44 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:39:32 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:53:06 03/05/23] [ERROR] cache_get_field_content_int - invalid datatype
+[02:54:02 03/08/23] [ERROR] CMySQLQuery::Execute[OnQueryFinished] - (error #1146) Table 's724_MCRP.stockmarket' doesn't exist (Query: "SELECT * FROM stockmarket")
+[04:29:29 03/08/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:07:55 03/08/23] [ERROR] CMySQLQuery::Execute[OnQueryFinished] - (error #1146) Table 's724_MCRP.stockmarket' doesn't exist (Query: "SELECT * FROM stockmarket")
+[06:47:15 03/08/23] [ERROR] CMySQLQuery::Execute[OnQueryFinished] - (error #1146) Table 's724_MCRP.stockmarket' doesn't exist (Query: "SELECT * FROM stockmarket")
+[06:49:34 03/08/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:43:02 03/08/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:08:20 03/08/23] [ERROR] CMySQLQuery::Execute[OnQueryFinished] - (error #1146) Table 's724_MCRP.stockmarket' doesn't exist (Query: "SELECT * FROM stockmarket")
+[14:23:53 03/08/23] [ERROR] CMySQLQuery::Execute[OnQueryFinished] - (error #1146) Table 's724_MCRP.stockmarket' doesn't exist (Query: "SELECT * FROM stockmarket")
+[14:25:13 03/08/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:45:42 03/08/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:50:38 03/08/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:25:06 03/09/23] [ERROR] CMySQLQuery::Execute[OnQueryFinished] - (error #1146) Table 's724_MCRP.stockmarket' doesn't exist (Query: "SELECT * FROM stockmarket")
+[06:22:07 03/09/23] [ERROR] CMySQLQuery::Execute[OnQueryFinished] - (error #1146) Table 's724_MCRP.stockmarket' doesn't exist (Query: "SELECT * FROM stockmarket")
+[06:29:19 03/09/23] [ERROR] CMySQLQuery::Execute[OnQueryFinished] - (error #1146) Table 's724_MCRP.stockmarket' doesn't exist (Query: "SELECT * FROM stockmarket")
+[06:29:56 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:54:09 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:03:27 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:54 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:22:21 03/09/23] [ERROR] CMySQLQuery::Execute[OnQueryFinished] - (error #1146) Table 's724_MCRP.stockmarket' doesn't exist (Query: "SELECT * FROM stockmarket")
+[09:23:01 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:23:21 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:23:34 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:24:24 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:25:23 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:25:40 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:29:44 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:31:44 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:32:37 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:35:04 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:37:34 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:37:45 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:38:04 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:38:13 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:41:32 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:47:32 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:49:05 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:50:52 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:52:25 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:53:11 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:54:02 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:57:07 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:01:28 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:05:01 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:06:56 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:09:02 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:10:08 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:14:35 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:16:38 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:18:07 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:19:28 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:19:52 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:20:06 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:25:16 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:36:25 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:39:21 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:43:35 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:47:48 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:48:32 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:48:56 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:51:09 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:52:11 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:57:28 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:09:31 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:10:23 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:10:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:11:43 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:12:01 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:14:45 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:17:00 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:42:41 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:50:51 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:05:03 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:05:17 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:21:47 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:41:45 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:46:01 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:47:11 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:55:30 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:55:39 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:58:23 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:58:46 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:59:25 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:02:12 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:03:35 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:06:07 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:06:37 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:16:18 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:19:10 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:19:13 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:20:30 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:32:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:37:59 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:40:27 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:57:49 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:01:18 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:01:37 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:02:59 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:09:08 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:09:46 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:14:53 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:15:25 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:19:04 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:22:05 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:28:21 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:29:19 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:31:38 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:41:39 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:42:30 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:44:08 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:46:36 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:47:23 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:47:35 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:48:42 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:50:56 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:00:06 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:02:48 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:05:34 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:13:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:15:16 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:17:49 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:18:31 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:22:29 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:23:26 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:35:50 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:35:55 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:36:22 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:36:22 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:36:31 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:36:31 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:36:37 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:36:39 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:36:44 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:37:27 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:37:27 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:37:27 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:37:37 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:37:37 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:37:37 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:37:38 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:37:38 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:37:38 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:37:41 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:37:41 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:37:41 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:37:45 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:37:47 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:37:49 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:39:44 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:40:28 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:15 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:21 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:21 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:21 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:21 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:21 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:41:33 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:47:42 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:01:55 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:03:46 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:17:55 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:18:17 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:18:48 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:19:20 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:22:27 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:31:50 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:35:13 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:43:39 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:26:06 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:39:05 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:44:12 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:48:27 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:48:59 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:52:40 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:53:58 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:11:06 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:17:59 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:18:24 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:21:51 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:22:21 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:27:03 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:32:16 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:39:58 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:42:38 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:44:36 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:56:06 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:57:06 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:02:51 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:07:38 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:32:25 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:34:05 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:43:08 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:35:39 03/09/23] [ERROR] cache_get_field_content_int - invalid datatype
+[03:51:20 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[04:40:00 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[04:48:28 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:25:11 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:59:27 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:29:57 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:31:36 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:43:40 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:53:27 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:10:31 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:44:53 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:59:30 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:03:51 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:07:27 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:43:05 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:54:31 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:57:11 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:06:01 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:06:54 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:12:05 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:13:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:15:50 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:36:18 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:41:49 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:47:51 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:54:33 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:57:19 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:58:15 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:04:33 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:08:19 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:08:49 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:10:02 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:10:30 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:14:59 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:17:50 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:17:53 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:18:33 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:21:33 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:23:05 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:27:13 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:29:45 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:30:01 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:32:24 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:32:24 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:34:46 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:36:43 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:38:12 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:39:33 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:40:35 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:40:51 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:48:14 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:55:26 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:58:25 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:03:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:05:51 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:14:32 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:25:12 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:27:23 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:33:09 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:34:25 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:36:04 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:37:42 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:42:53 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:46:07 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:56:25 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:58:27 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:10:02 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:13:33 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:25:59 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:27:29 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:29:19 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:31:23 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:31:29 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:34:22 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:37:33 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:38:10 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:38:18 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:38:21 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:38:30 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:39:56 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:41:38 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:43:30 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:43:42 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:45:42 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:45:50 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:46:21 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:48:30 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:50:36 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:54:49 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:59:09 03/10/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=1 WHERE `a_sql`=148 LIMIT 1")
+[13:01:42 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:01:49 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:07:00 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:09:58 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:11:26 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:12:18 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:16:22 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:16:49 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:17:00 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:20:42 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:22:52 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:25:03 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:29:19 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:34:59 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:38:29 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:40:39 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:49:26 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:54:52 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:59:46 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:03:46 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:06:40 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:08:49 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:11:04 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:14:37 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:16:13 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:17:05 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:19:07 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:24:26 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:25:20 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:28:03 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:28:42 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:30:53 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:35:26 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:35:52 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:47:01 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:19:01 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:21:42 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:21:44 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:25:57 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:38:48 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:42:34 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:45:19 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:49:21 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:02:19 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:04:37 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:15:55 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:21:36 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:23:51 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:26:08 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:28:37 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:00:11 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:25:47 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:37:55 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:50:59 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:21:58 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:47:54 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:13:15 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:25:12 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:37:50 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:45:35 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:49:38 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:00:31 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:03:11 03/10/23] [ERROR] cache_get_field_content_int - invalid datatype
+[03:35:30 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[03:46:01 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[03:49:31 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[04:50:27 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[04:51:40 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:04:42 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:05:45 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:12:47 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:18:47 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:20:07 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:26:23 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:28:04 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:31:04 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:34:49 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:37:47 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:38:25 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:47:10 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:25:32 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:30:55 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:34:31 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:55:41 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:06:43 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:15:09 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:24:28 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:30:30 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:33:02 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:41:13 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:41:21 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:43:53 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:50:17 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:02:02 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:06:15 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:08:00 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:14:20 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:29:51 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:31:39 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:37:27 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:54:11 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:00:20 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:05:23 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:26:41 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:27:14 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:46:34 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:47:13 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:16:09 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:29:39 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:37:59 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:53:24 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:55:38 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:03:32 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:04:24 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:06:15 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:12:03 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:14:15 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:17:26 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:20:06 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:21:05 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:26:16 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:26:55 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:37:20 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:39:12 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:45:13 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:51:39 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:52:41 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:53:54 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:55:16 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:55:20 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:14:21 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:15:10 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:19:12 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:22:07 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:22:09 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:27:09 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:29:29 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:34:24 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:35:47 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:37:01 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:37:35 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:42:59 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:48:36 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:48:54 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:53:32 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:54:40 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:59:19 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:04:04 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:04:37 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:05:40 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:12:08 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:13:53 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:14:33 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:19:04 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:27:09 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:28:09 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:28:35 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:29:52 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:30:35 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:33:58 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:35:58 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:38:54 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:39:14 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:42:48 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:47:13 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:47:31 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:47:54 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:48:13 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:49:22 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:50:06 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:51:55 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:54:39 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:02:42 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:11:50 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:12:02 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:12:17 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:12:55 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:14:50 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:14:52 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:17:41 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:19:45 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:22:42 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:23:07 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:23:39 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:25:55 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:29:13 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:33:59 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:45:17 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:49:19 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:50:25 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:57:31 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:57:32 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:02:32 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:03:11 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:05:49 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:06:27 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:08:16 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:08:41 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:10:33 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:15:01 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:20:04 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:21:14 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:23:51 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:26:06 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:30:55 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:33:54 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:34:27 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:34:46 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:50:30 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:51:55 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:51:59 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:02:44 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:02:54 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:06:32 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:06:51 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:09:33 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:13:37 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:06 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:48:22 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:56:27 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:56:46 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:59:31 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:02:16 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:08:38 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:09:24 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:10:45 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:11:21 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:12:33 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:17:07 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:17:32 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:06 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:27:37 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:33:19 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:34:40 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:43:35 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:47:24 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:10:17 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:11:41 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:12:23 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:14:01 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:31:19 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:31:56 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:38:34 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:43:58 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:53:57 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:00:11 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:00:39 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:06:52 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:07:18 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:08:49 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:13:56 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:14:47 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:45:27 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:48:29 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:04:36 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:24:13 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:34:38 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:32:08 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:44:54 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:54:34 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[22:14:57 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[22:16:35 03/11/23] [ERROR] cache_get_field_content_int - invalid datatype
+[01:36:42 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[02:55:18 03/12/23] [ERROR] CMySQLQuery::Execute[listaAktivnostHelpera] - (error #1054) Unknown column 'aktivnost' in 'field list' (Query: "SELECT `p_name`, `helper_level`, `aktivnost` FROM `users` WHERE `helper_level` > '0'")
+[02:55:20 03/12/23] [ERROR] CMySQLQuery::Execute[listaAktivnostHelpera] - (error #1054) Unknown column 'aktivnost' in 'field list' (Query: "SELECT `p_name`, `helper_level`, `aktivnost` FROM `users` WHERE `helper_level` > '0'")
+[02:55:22 03/12/23] [ERROR] CMySQLQuery::Execute[listaAktivnostHelpera] - (error #1054) Unknown column 'aktivnost' in 'field list' (Query: "SELECT `p_name`, `helper_level`, `aktivnost` FROM `users` WHERE `helper_level` > '0'")
+[03:46:29 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:26:45 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:45:36 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:14:48 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:19:09 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:34:26 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:36:17 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:36:48 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:38:49 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:45:16 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:50:33 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:50:34 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:55:40 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:56:59 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:58:50 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:13:03 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:14:06 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:14:14 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:38:37 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:03:33 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:09:27 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:28:04 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:33:46 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:47:44 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:48:38 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:53:10 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:58:40 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:09:22 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:17:34 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:26:25 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:30:09 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:30:12 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:41:36 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:17:51 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:28:07 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:35:39 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:44:18 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:56:03 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:57:37 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:03:08 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:09:04 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:10:04 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:11:04 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:23:26 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:24:39 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:25:25 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:25:47 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:36:29 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:37:57 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:50:13 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:12:12 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:13:23 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:15:29 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:24:17 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:29:01 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:29:53 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:36:13 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:36:54 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:38:25 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:40:49 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:45:39 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:46:58 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:51:55 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:52:31 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:53:54 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:55:56 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:58:15 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:02:23 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:03:00 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:03:03 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:05:19 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:12:20 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:19:14 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:19:48 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:22:40 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:31:20 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:32:57 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:35:03 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:35:49 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:36:14 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:37:09 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:41:46 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:45:25 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:50:54 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:01:37 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:02:20 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:04:44 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:12:17 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:12:46 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:13:36 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:16:41 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:17:23 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:37:11 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:41:30 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:43:07 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:07:05 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:11:01 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:12:36 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:31:12 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:35:34 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:37:43 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:42:02 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:49:31 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:03:43 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:15:25 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:16:03 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:17:11 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:23:05 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:29:57 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:30:43 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:31:18 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:31:24 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:33:42 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:35:04 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:36:30 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:40:16 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:44:11 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:46:08 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:47:44 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:56:48 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:57:19 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:04:09 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:13:51 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:14:36 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:16:23 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:16:57 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:18:48 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:21:34 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:23:04 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:31:24 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:37:04 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:41:30 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:43:24 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:17:45 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:21:59 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:23:52 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:28:48 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:30:57 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:31:30 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:32:46 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:33:12 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:38:12 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:44:13 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:44:54 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:49:08 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:52:47 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:53:34 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:01:16 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:02:23 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:03:13 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:05:43 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:07:09 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:09:20 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:10:25 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:12:40 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:23:55 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:25:13 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:25:44 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:27:41 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:27:50 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:29:32 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:53:19 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:03:14 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:07:31 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:09:36 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:12:52 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:08:20 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:22:29 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:27:38 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:39:48 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[22:12:08 03/12/23] [ERROR] cache_get_field_content_int - invalid datatype
+[02:29:46 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[02:32:31 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[03:32:41 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[04:08:27 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:23:47 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:33:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:41:01 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:42:58 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:52:12 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:56:00 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:57:07 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:16:19 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:19:25 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:19:25 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:22:38 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:34:50 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:47:42 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:30:56 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:57:42 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:04:06 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:13:43 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:21:28 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:21:32 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:25:09 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:26:04 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:26:28 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:28:10 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:32:13 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:32:31 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:35:43 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:38:02 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:39:17 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:43:46 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:04:18 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:05:57 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:08:23 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:12:00 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:42:11 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:48:22 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:05:17 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:14:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:40:00 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:45:51 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:46:56 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:27:50 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:31:18 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:40:09 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:42:19 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:51:07 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:52:52 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:54:23 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:16:56 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:18:27 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:24:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:28:54 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:33:24 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:40:53 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:41:42 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:43:06 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:44:47 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:50:30 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:51:25 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:56:30 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:58:52 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:59:01 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:04:16 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:07:15 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:10:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:14:09 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:14:48 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:21:16 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:22:32 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:23:43 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:23:52 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:26:40 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:28:31 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:28:58 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:43:26 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:45:06 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:45:46 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:46:12 03/13/23] [ERROR] CMySQLQuery::Execute[listaAktivnostAdmina] - (error #1054) Unknown column 'aktivnost' in 'field list' (Query: "SELECT `p_name`, `admin_lvl`, `aktivnost` FROM `users` WHERE `admin_lvl` > '0'")
+[14:47:47 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:49:51 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:52:49 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:53:46 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:58:29 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:02:01 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:02:42 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:03:34 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:04:10 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:05:09 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:05:42 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:05:46 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:11:56 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:18:42 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:52:17 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:16:40 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:22:50 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:14 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:17 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:17 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:17 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:42:42 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:44:44 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:59:11 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:01:45 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:23:16 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:12:07 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:16:22 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:17:59 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:20:35 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:31:19 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:38:24 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:58:07 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:44:06 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:36:46 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:46:13 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:47:01 03/13/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:38:50 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:46:47 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:18:24 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:15:13 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:53:49 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:07:28 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:32:21 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:33:16 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:48:34 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:09:29 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:10:40 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:23:25 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:43:25 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:55:11 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:00:10 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:02:25 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:05:31 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:20:09 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:36:43 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:42:55 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:46:25 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:47:22 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:49:59 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:53:56 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:29:33 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:31:29 03/14/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'property_id_1' in 'field list' (Query: "UPDATE `users` SET `property_id_1` = '0' WHERE `user_id` = '119' LIMIT 1")
+[14:32:11 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:02:18 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:18:45 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:20:25 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:23:17 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:30:00 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:33:42 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:39:52 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:46:40 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:50:06 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:55:29 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:56:33 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:13:51 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:22:15 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:25:56 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:26:20 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:35:45 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:40:17 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:45:39 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:45:58 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:50:04 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:00:05 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:03:31 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:05:27 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:06:16 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:06:33 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:15:06 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:15:06 03/14/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=1 WHERE `a_sql`=214 LIMIT 1")
+[18:16:46 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:17:00 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:35:47 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:45:18 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:48:10 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:55:42 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:39:14 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:50:34 03/14/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:41:23 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:42:46 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:29:47 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:30:15 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:32:58 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:51:48 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:18:15 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:22:49 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:31:58 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:26:45 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:50:12 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:51:50 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:08:34 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:20:17 03/15/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=1 WHERE `a_sql`=166 LIMIT 1")
+[15:42:45 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:23:16 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:32:10 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:36:04 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:37:56 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:43:18 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:45:17 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:51:09 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:52:33 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:53:46 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:57:37 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:58:06 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:04:08 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:08:09 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:10:18 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:12:43 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:14:48 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:15:19 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:16:57 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:19:11 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:22:26 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:23:07 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:23:42 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:26:42 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:33:43 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:38:37 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:49:01 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:59:25 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:01:03 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:07:10 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:16:02 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:23:09 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:24:01 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:33:23 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:42:33 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:44:23 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:01:17 03/15/23] [ERROR] cache_get_field_content_int - invalid datatype
+[04:40:00 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[04:41:34 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:21:42 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:30:03 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:50:26 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:25:05 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:31:02 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:34:06 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:36:46 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:50:00 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:10:18 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:11:06 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:32:12 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:40:46 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:06:35 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:07:49 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:12:08 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:16:55 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:17:24 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:17:55 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:22:57 03/16/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=1 WHERE `a_sql`=150 LIMIT 1")
+[12:39:11 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:33:47 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:37:14 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:44:57 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:05:17 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:38:23 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:06:57 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:00:51 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:18:03 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:28:46 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:55:17 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:09:05 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[20:34:23 03/16/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:43:47 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:45:27 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:46:16 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:15:53 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:55:51 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[06:58:01 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:40:01 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:01:26 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:14:54 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:16:49 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:26:32 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:41:43 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:52:47 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:54:36 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[08:59:01 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:00:57 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:26:40 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:28:44 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:29:40 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:35:29 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:37:23 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:38:44 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:42:30 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:46:31 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:48:16 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:59:48 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:03:31 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:04:25 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:04:32 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:07:28 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:15:19 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:17:06 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:19:16 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:28:49 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:39:42 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:46:35 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:59:21 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:00:37 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:32:04 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:48:30 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:50:11 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:01:50 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:09:39 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:11:09 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:13:21 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:13:23 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:16:38 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:23:27 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:14:19 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:26:37 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:27:50 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:22:49 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:32:06 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:02:17 03/17/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=1 WHERE `a_sql`=141 LIMIT 1")
+[17:04:56 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:09:46 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:14:03 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:27:13 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:33:23 03/17/23] [ERROR] cache_get_field_content_int - invalid datatype
+[07:42:24 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:49:24 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[09:56:03 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:00:00 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:18:33 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:31:00 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:38:46 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[10:40:54 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[11:06:47 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:00:39 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:01:11 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:06:40 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:16:17 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:19:56 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:26:24 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:29:52 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:33:01 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:39:23 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:43:19 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:43:42 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[12:51:50 03/18/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=1 WHERE `a_sql`=150 LIMIT 1")
+[13:34:39 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:37:11 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:38:02 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:43:06 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:45:26 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[13:56:53 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:54:59 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:25:30 03/18/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:16:39 03/19/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:29:04 03/19/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:37:39 03/21/23] [ERROR] cache_get_field_content_int - invalid datatype
+[14:27:09 03/22/23] [ERROR] cache_get_field_content_int - invalid datatype
+[19:18:42 03/22/23] [ERROR] cache_get_field_content_int - invalid datatype
+[03:37:07 03/23/23] [ERROR] cache_get_field_content_int - invalid datatype
+[04:03:14 03/23/23] [ERROR] cache_get_field_content_int - invalid datatype
+[04:53:55 03/23/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:21:09 03/23/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:24:07 03/23/23] [ERROR] cache_get_field_content_int - invalid datatype
+[05:30:04 03/23/23] [ERROR] cache_get_field_content_int - invalid datatype
+[03:10:45 03/24/23] [ERROR] cache_get_field_content_int - invalid datatype
+[03:41:07 03/24/23] [ERROR] cache_get_field_content_int - invalid datatype
+[03:45:46 03/24/23] [ERROR] cache_get_field_content_int - invalid datatype
+[04:31:07 03/24/23] [ERROR] cache_get_field_content_int - invalid datatype
+[04:35:28 03/24/23] [ERROR] cache_get_field_content_int - invalid datatype
+[04:36:06 03/24/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'veh_amount_0' in 'field list' (Query: "UPDATE `vehicle_salon` SET `veh_amount_0` = '49993' WHERE `salon_id` = '10' LIMIT 1")
+[04:36:14 03/24/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'veh_amount_0' in 'field list' (Query: "UPDATE `vehicle_salon` SET `veh_amount_0` = '50093' WHERE `salon_id` = '10' LIMIT 1")
+[21:38:56 03/25/23] [ERROR] cache_get_field_content_int - invalid datatype
+[21:39:48 03/25/23] [ERROR] cache_get_field_content_int - invalid datatype
+[15:55:05 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2002) Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)
+[15:55:05 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2002) Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)
+[15:55:05 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2002) Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)
+[15:55:05 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2002) Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)
+[16:00:24 03/26/23] [ERROR] CMySQLConnection::Connect - (error #1044) Access denied for user 'u733_ZjUNWs3wwd'@'%' to database 's733_MCRP'
+[16:00:24 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2013) Lost connection to MySQL server at 'reading initial communication packet', system error: 9
+[16:00:25 03/26/23] [ERROR] CMySQLConnection::Connect - (error #1044) Access denied for user 'u733_ZjUNWs3wwd'@'%' to database 's733_MCRP'
+[16:00:25 03/26/23] [ERROR] CMySQLConnection::Connect - (error #1044) Access denied for user 'u733_ZjUNWs3wwd'@'%' to database 's733_MCRP'
+[16:06:33 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2002) Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)
+[16:06:33 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2002) Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)
+[16:06:33 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2002) Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)
+[16:06:33 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2002) Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)
+[16:10:12 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2013) Lost connection to MySQL server at 'reading initial communication packet', system error: 9
+[16:21:02 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2013) Lost connection to MySQL server at 'reading initial communication packet', system error: 9
+[16:33:01 03/26/23] [ERROR] cache_get_field_content_int - invalid datatype
+[16:49:32 03/26/23] [ERROR] cache_get_field_content_int - invalid datatype
+[17:20:52 03/26/23] [ERROR] CMySQLQuery::Execute[] - (error #1054) Unknown column 'a_Property' in 'field list' (Query: "UPDATE `medalje` SET `a_Property`=1 WHERE `a_sql`=225 LIMIT 1")
+[17:22:07 03/26/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:21:10 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2013) Lost connection to MySQL server at 'reading initial communication packet', system error: 9
+[18:24:52 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2013) Lost connection to MySQL server at 'reading initial communication packet', system error: 9
+[18:28:07 03/26/23] [ERROR] cache_get_field_content_int - invalid datatype
+[18:51:00 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2013) Lost connection to MySQL server at 'reading initial communication packet', system error: 9
+[21:45:10 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2013) Lost connection to MySQL server at 'reading initial communication packet', system error: 9
+[22:25:19 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2013) Lost connection to MySQL server at 'reading initial communication packet', system error: 9
