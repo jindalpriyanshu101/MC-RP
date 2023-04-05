@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet href="file:///E|/SAMP Scripts/Mumbai Roleplay/port_8970/pawno/xml/pawndoc.xsl" type="text/xsl"?>
+<doc source="E:\SAMP Scripts\Mumbai Roleplay\port_8970\pawno\include\discord-connector.inc">
+	<assembly>
+		<name>discord-connector.inc</name>
+	</assembly>
+	<members>
+
+		<!-- enumerations -->
+
+		<!-- constants -->
+		<member name="C:false" value="0">
+			<tagname value="bool"/>
+		</member>
+
+		<!-- variables -->
+		<member name="F:__date">
+		</member>
+		<member name="F:__file">
+		</member>
+		<member name="F:__time">
+		</member>
+
+		<!-- functions -->
+		<member name="M:DCC_ClearBotNickname" syntax="DCC_ClearBotNickname(guild)">
+			<stacksize value="4"/>
+			<dependency name="DCC_SetBotNickname"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnChannelCreate" syntax="DCC_OnChannelCreate(channel)">
+			<stacksize value="1"/>
+			<param name="channel">
+				<paraminfo>DCC_Channel </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnChannelDelete" syntax="DCC_OnChannelDelete(channel)">
+			<stacksize value="1"/>
+			<param name="channel">
+				<paraminfo>DCC_Channel </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnChannelUpdate" syntax="DCC_OnChannelUpdate(channel)">
+			<stacksize value="1"/>
+			<param name="channel">
+				<paraminfo>DCC_Channel </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildCreate" syntax="DCC_OnGuildCreate(guild)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildDelete" syntax="DCC_OnGuildDelete(guild)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildMemberAdd" syntax="DCC_OnGuildMemberAdd(guild, user)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildMemberRemove" syntax="DCC_OnGuildMemberRemove(guild, user)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildMemberUpdate" syntax="DCC_OnGuildMemberUpdate(guild, user)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildMemberVoiceUpdate" syntax="DCC_OnGuildMemberVoiceUpdate(guild, user, channel)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+			<param name="channel">
+				<paraminfo>DCC_Channel </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildRoleCreate" syntax="DCC_OnGuildRoleCreate(guild, role)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+			<param name="role">
+				<paraminfo>DCC_Role </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildRoleDelete" syntax="DCC_OnGuildRoleDelete(guild, role)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+			<param name="role">
+				<paraminfo>DCC_Role </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildRoleUpdate" syntax="DCC_OnGuildRoleUpdate(guild, role)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+			<param name="role">
+				<paraminfo>DCC_Role </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnGuildUpdate" syntax="DCC_OnGuildUpdate(guild)">
+			<stacksize value="1"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnMessageCreate" syntax="DCC_OnMessageCreate(message)">
+			<stacksize value="1"/>
+			<param name="message">
+				<paraminfo>DCC_Message </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnMessageDelete" syntax="DCC_OnMessageDelete(message)">
+			<stacksize value="1"/>
+			<param name="message">
+				<paraminfo>DCC_Message </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnMessageReaction" syntax="DCC_OnMessageReaction(message, reaction_user, emoji, reaction_type)">
+			<stacksize value="1"/>
+			<param name="message">
+				<paraminfo>DCC_Message </paraminfo>
+			</param>
+			<param name="reaction_user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+			<param name="emoji">
+				<paraminfo>DCC_Emoji </paraminfo>
+			</param>
+			<param name="reaction_type">
+				<paraminfo>DCC_MessageReactionType </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_OnUserUpdate" syntax="DCC_OnUserUpdate(user)">
+			<stacksize value="1"/>
+			<param name="user">
+				<paraminfo>DCC_User </paraminfo>
+			</param>
+		</member>
+		<member name="M:DCC_SetBotNickname" syntax="DCC_SetBotNickname(guild, nickname[])">
+			<attribute name="native"/>
+			<referrer name="DCC_ClearBotNickname"/>
+			<param name="guild">
+				<paraminfo>DCC_Guild </paraminfo>
+			</param>
+			<param name="nickname">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+
+	</members>
+</doc>
