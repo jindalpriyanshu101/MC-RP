@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
-<?xml-stylesheet href="file:///F|/MC-RP/pawno/xml/pawndoc.xsl" type="text/xsl"?>
-<doc source="F:\MC-RP\gamemodes\mafia-city-roleplay.pwn">
+<?xml-stylesheet href="file:///D|/mcrp/MC-RP/pawno/xml/pawndoc.xsl" type="text/xsl"?>
+<doc source="D:\mcrp\MC-RP\gamemodes\mafia-city-roleplay.pwn">
 	<assembly>
 		<name>mafia-city-roleplay.pwn</name>
 	</assembly>
@@ -33830,6 +33830,7 @@
 		<member name="M:CST_SetObjectMaterial" syntax="CST_SetObjectMaterial(objectid, materialindex, modelid, txdname[], texturename[], materialcolor)">
 			<attribute name="native"/>
 			<referrer name="KreirajObjekte"/>
+			<referrer name="mech"/>
 			<param name="objectid">
 			</param>
 			<param name="materialindex">
@@ -33843,6 +33844,32 @@
 				<paraminfo> [] </paraminfo>
 			</param>
 			<param name="materialcolor">
+			</param>
+		</member>
+		<member name="M:CST_SetObjectMaterialText" syntax="CST_SetObjectMaterialText(objectid, text[], materialindex, materialsize, fontface[], fontsize, bold, fontcolor, backcolor, textalignment)">
+			<attribute name="native"/>
+			<referrer name="mech"/>
+			<param name="objectid">
+			</param>
+			<param name="text">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="materialindex">
+			</param>
+			<param name="materialsize">
+			</param>
+			<param name="fontface">
+				<paraminfo> [] </paraminfo>
+			</param>
+			<param name="fontsize">
+			</param>
+			<param name="bold">
+			</param>
+			<param name="fontcolor">
+			</param>
+			<param name="backcolor">
+			</param>
+			<param name="textalignment">
 			</param>
 		</member>
 		<member name="M:CST_SetPVarFloat" syntax="CST_SetPVarFloat(playerid, varname[], float_value)">
@@ -38735,6 +38762,7 @@
 			<referrer name="CreateVendingMachines"/>
 			<referrer name="IPL_CreateObject"/>
 			<referrer name="KreirajObjekte"/>
+			<referrer name="mech"/>
 			<referrer name="DestroyFallObject"/>
 			<param name="modelid">
 			</param>
@@ -83251,7 +83279,6 @@
 		</member>
 		<member name="M:StartReaction" syntax="StartReaction()">
 			<stacksize value="7"/>
-			<referrer name="SyncTime"/>
 			<dependency name="EOS"/>
 			<dependency name="GetTickCount"/>
 			<dependency name="SendClientMessageToAll"/>
@@ -83742,7 +83769,6 @@
 			<dependency name="ServerInfo"/>
 			<dependency name="SetCameraBehindPlayer"/>
 			<dependency name="SetMafiaPaket"/>
-			<dependency name="StartReaction"/>
 			<dependency name="TKWarnintTime"/>
 			<dependency name="TorbaVremeIstek"/>
 			<dependency name="VPIK_ENUM"/>
@@ -105220,7 +105246,10 @@
 		<member name="M:mech" syntax="mech(playerid)">
 			<stacksize value="16"/>
 			<referrer name="gzs_OnGameModeInit"/>
+			<dependency name="CST_SetObjectMaterial"/>
+			<dependency name="CST_SetObjectMaterialText"/>
 			<dependency name="CreateDynamicObject"/>
+			<dependency name="CreateObject"/>
 			<dependency name="SetDynamicObjectMaterial"/>
 			<dependency name="SetDynamicObjectMaterialText"/>
 			<dependency name="tmpobjid"/>

@@ -25858,7 +25858,7 @@ task SyncTime[60000]()
 	}
 	if( tmpminute % 18 == 0 && tmpminute != 0 ) {
 
-		StartReaction( );
+		//StartReaction( );
 
 		SaveServerStats( );
 	}
@@ -29398,8 +29398,13 @@ WhisperRadiusCar( Float:radi, playerid, string[ 256 ], col1 = 0, carid ) {
 
 				}
 				else {
-					if(col1 == 0) SendClientMessageEx(i, gPlayerData[ i ][ E_PLAYER_ME_COLOR ], string);
-					else SendClientMessageEx(i, col1, string);
+					if(col1 == 0) {
+						SendClientMessageEx(i, gPlayerData[ i ][ E_PLAYER_ME_COLOR ], string);
+					}
+
+					else {
+						SendClientMessageEx(i, col1, string);
+					}
 				}
 			}
 		}
@@ -72226,7 +72231,7 @@ CMD:makeadmin( playerid, params[] ) {
 if (gPlayerData[playerid][E_PLAYER_ADMIN_LEVEL] < 5) {
     SendErrorMessage(playerid, "You must be admin level 5 or higher to use this command.");
     return 1;
-} else if (gPlayerData[playerid][E_PLAYER_DEV_LEVEL] == 2 || !IsPlayerAdmin(playerid)) {
+} else if (gPlayerData[playerid][E_PLAYER_DEV_LEVEL] == 2 || IsPlayerAdmin(playerid)) {
     
 		if( !AdminDuty[ playerid ]) return SendErrorMessage( playerid, "You must be on admin duty!" );
 
@@ -72270,7 +72275,7 @@ if (gPlayerData[playerid][E_PLAYER_ADMIN_LEVEL] < 5) {
 		else if( kolicina >= 1 && kolicina <= 7 ) {
 
 			if( kolicina == 6 || kolicina == 7 ) {
-				if( gPlayerData[ playerid ][ E_PLAYER_ADMIN_LEVEL ] < 7 ) return SendErrorMessage( playerid, "Only OWNERS can provide a Management and an owner." );
+				//if( gPlayerData[ playerid ][ E_PLAYER_ADMIN_LEVEL ] < 7 ) return SendErrorMessage( playerid, "Only OWNERS can provide a Management and an owner." );
 				if( !IsPlayerAdmin( playerid ) ) return SendErrorMessage( playerid, "You must be an rcon admin to give a leader or owner." );
 			}
 

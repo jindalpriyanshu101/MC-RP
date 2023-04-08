@@ -1751,3 +1751,6 @@
 [18:51:00 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2013) Lost connection to MySQL server at 'reading initial communication packet', system error: 9
 [21:45:10 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2013) Lost connection to MySQL server at 'reading initial communication packet', system error: 9
 [22:25:19 03/26/23] [ERROR] CMySQLConnection::Connect - (error #2013) Lost connection to MySQL server at 'reading initial communication packet', system error: 9
+[13:40:48 04/08/23] [ERROR] CMySQLConnection::Connect - (error #2005) Unknown MySQL server host 'maple.db.ashhost.in' (0)
+[13:40:48 04/08/23] [ERROR] CMySQLConnection::Connect - (error #2005) Unknown MySQL server host 'maple.db.ashhost.in' (0)
+[13:40:48 04/08/23] [ERROR] CMySQLConnection::Connect - (error #2005) Unknown MySQL server host 'maple.db.ashhost.in' (0)

@@ -4273,3 +4273,340 @@ v0.3.7-R2, (C)2005-2015 SA-MP Team
 [18:50:58] Bitcoin price updated! Price = 36000.000000
 [19:00:11] Bitcoin price updated! Price = 36000.000000
 [19:10:24] Bitcoin price updated! Price = 36000.000000
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[13:39:18] password = ""  (string)
+[13:39:18] 
+[13:39:18] Server Plugins
+[13:39:18] --------------
+[13:39:18]  Loading plugin: crashdetect.so
+[13:39:23]   Failed.
+[13:39:23]  Loading plugin: MapAndreas.so
+[13:39:23]   Failed.
+[13:39:23]  Loading plugin: mysql_static.so
+[13:39:24]   Failed.
+[13:39:24]  Loading plugin: SKY.so
+[13:39:24]   Failed.
+[13:39:24]  Loading plugin: pawncmd.so
+[13:39:25]   Failed.
+[13:39:25]  Loading plugin: pawnraknet.so
+[13:39:26]   Failed.
+[13:39:26]  Loading plugin: sscanf.so
+[13:39:29]   Failed.
+[13:39:29]  Loading plugin: streamer.so
+[13:39:31]   Failed.
+[13:39:31]  Loaded 0 plugins.
+
+[13:39:32] 
+[13:39:32] Filterscripts
+[13:39:32] ---------------
+[13:39:32]   Loading filterscript 'fps.amx'...
+[13:39:32]   Loading filterscript 'campfire.amx'...
+[13:39:32]   Loaded 2 filterscripts.
+
+[13:39:32] Script[gamemodes/mafia-city-roleplay.amx]: Run time error 19: "File or function is not found"
+[13:39:32] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[13:40:38] password = ""  (string)
+[13:40:38] 
+[13:40:38] Server Plugins
+[13:40:38] --------------
+[13:40:38]  Loading plugin: crashdetect
+[13:40:38]   CrashDetect plugin 4.19.4
+[13:40:38]   Loaded.
+[13:40:38]  Loading plugin: MapAndreas
+[13:40:38]   Loaded.
+[13:40:38]  Loading plugin: mysql
+[13:40:41]  >> plugin.mysql: R39-6 successfully loaded.
+[13:40:41]   Loaded.
+[13:40:41]  Loading plugin: SKY
+[13:40:41] 
+[13:40:41]  ===============================
+[13:40:41]    
+[13:40:41]    < SKY - 2.2.2 >
+[13:40:41]    
+[13:40:41]    (c) 2008 - Present | YSF Maintainers
+[13:40:41]    (c) 2015 | Oscar "Slice" Broman
+[13:40:41]    
+[13:40:41]    Server Version: 0.3.7 R2
+[13:40:41]    Operating System: Windows
+[13:40:41]    Built on: Jan 20 2020 at 22:21:16
+[13:40:41]    
+[13:40:41]  ===============================
+[13:40:41] 
+[13:40:41]   Loaded.
+[13:40:41]  Loading plugin: pawncmd
+[13:40:41] Pawn.CMD plugin v3.2.0 by urShadow has been loaded
+[13:40:41]   Loaded.
+[13:40:41]  Loading plugin: pawnraknet
+[13:40:41] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.4.1 | 2016 - 2020
+    |--------------------------------
+    | Author and maintainer: urShadow
+
+
+    | Compiled: Jun 18 2020 at 14:19:11
+    |--------------------------------------------------------------
+    | Forum thread: https://forum.sa-mp.com/showthread.php?t=640306
+    |--------------------------------------------------------------
+    | Repository: https://github.com/urShadow/Pawn.RakNet
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/urShadow/Pawn.RakNet/wiki
+
+[13:40:41]   Loaded.
+[13:40:41]  Loading plugin: sscanf
+[13:40:41] 
+
+[13:40:41]  ===============================
+
+[13:40:41]       sscanf plugin loaded.     
+
+[13:40:41]          Version:  2.8.3        
+
+[13:40:41]   (c) 2018 Alex "Y_Less" Cole  
+
+[13:40:41]  ===============================
+
+[13:40:41]   Loaded.
+[13:40:41]  Loading plugin: streamer
+[13:40:41] 
+
+*** Streamer Plugin v2.9.3 by Incognito loaded ***
+
+[13:40:41]   Loaded.
+[13:40:41]  Loaded 8 plugins.
+
+[13:40:41] 
+[13:40:41] Filterscripts
+[13:40:41] ---------------
+[13:40:41]   Loading filterscript 'fps.amx'...
+[13:40:41]   Loading filterscript 'campfire.amx'...
+[13:40:41]   Loaded 2 filterscripts.
+
+[13:40:42] *** fixes.inc warning: Server var `maxplayers` (200) < `MAX_PLAYERS` (1000), wasting memory.
+[13:40:42] ***
+[13:40:42] ***                    Disable this message with:
+[13:40:42] ***
+[13:40:42] ***                        #define FIXES_GetMaxPlayersMsg 0
+[13:40:42] ***
+[13:40:42]   Filterscript '../scriptfiles/callbackfix.amx' loaded.
+[13:40:42]  
+[13:40:42]  ======================================= 
+[13:40:42]  |                                     | 
+[13:40:42]  |    Optimising code, this may take   | 
+[13:40:42]  |        a little bit of time.        | 
+[13:40:42]  |                                     | 
+[13:40:42]  |            Please wait...           | 
+[13:40:42]  |                                     | 
+[13:40:42]  |=====================================| 
+[13:40:42]  |                                     | 
+[13:40:42]  | Note that these optimisations are   | 
+[13:40:42]  | designed to improve performance     | 
+[13:40:42]  | with the JIT plugin, which you are  | 
+[13:40:42]  | not currently using.  Get it here:  | 
+[13:40:42]  |                                     | 
+[13:40:42]  |      https://git.io/jit-plugin      | 
+[13:40:42]  |                                     | 
+[13:40:42]  ======================================= 
+[13:40:42]  
+[13:40:48]  
+[13:40:48]  
+[13:40:48]  
+[13:40:48]  ======================================= 
+[13:40:48]  |                                     | 
+[13:40:48]  |        YSI version 5.03.0689        | 
+[13:40:48]  |        By Alex "Y_Less" Cole        | 
+[13:40:48]  |                                     | 
+[13:40:48]  ======================================= 
+[13:40:48]  
+[13:40:48] [Pawn.CMD] Plugin::n_PC_RegAlias: command 'aunsuspect' not found
+[13:40:48] [Pawn.CMD] Plugin::n_PC_RegAlias: command 'ovips' not found
+[13:40:48]  
+[13:40:48] --------------------------------------
+[13:40:48]  Anticheat Nex-AC loaded!
+[13:40:48]  Anticheat version: 1.9.49
+[13:40:48]  Author: Nexius
+[13:40:48] --------------------------------------
+
+[13:40:48] [ADM] Info: Load 3DTryg v4.6.1 for SA:MP 0.3.7 by Abyss Morgan
+[13:40:48] [ADM] Info: MapAndreas successfully init.
+[13:40:48] Connection failed u733_7eVM3vwWPQ@maple.db.ashhost.in -> s733_mcrp
+[13:40:48] Bitcoin price updated! Price = 36000.000000
+[13:40:49] AntiCheat loaded!
+[13:40:49] Server statistics read properly!
+[13:40:49] Old betting pairs, loaded!
+[13:40:49] Old betting pairs, loaded!
+[13:40:49] Old betting pairs, loaded!
+[13:40:49] Old betting pairs, loaded!
+[13:40:49] Old betting pairs, loaded!
+[13:40:49] Old betting pairs, loaded!
+[13:40:49] Old betting pairs, loaded!
+[13:40:49] Old betting pairs, loaded!
+[13:40:49] Old betting pairs, loaded!
+[13:40:49] Old betting pairs, loaded!
+[13:40:49] [debug]
+[13:40:49] [debug] Parameter count corrections:
+[13:40:49] [debug]
+[13:40:49] [debug] The 1st mangled argments (e.g. `<1073741823 arguments>`) below should read `<0 arguments>`
+[13:40:49] [debug]
+[13:40:49] [debug] Run time error 4: "Array index out of bounds"
+[13:40:49] [debug]  Attempted to read/write array element at index 36562336 in array of size 50
+[13:40:49] [debug] AMX backtrace:
+[13:40:49] [debug] #0 006c5aac in public gzs_OnGameModeInit () at F:\MC-RP\gamemodes\mafia-city-roleplay.pwn:36292
+[13:40:49] [debug] #1 00575798 in public als_mysql_OnGameModeInit () at F:\MC-RP\pawno\include\GZ_ShapesALS.inc:118
+[13:40:49] [debug] #2 0047de8c in public Tryg3D_OnGameModeInit () at ./modules/server/mysql.pwn:36
+[13:40:49] [debug] #3 000caa94 in public ac_OnGameModeInit () at F:\MC-RP\pawno\include\3DTryg.inc:5782
+[13:40:49] [debug] #4 00087378 in public GEOLITE_OnGameModeInit () at F:\MC-RP\pawno\include\nex-ac.inc:3196
+[13:40:49] [debug] #5 00078f84 in public FC_OnGameModeInit () at F:\MC-RP\pawno\include\geolite.inc:125
+[13:40:49] [debug] #6 native CallLocalFunction () in samp-server.exe
+[13:40:49] [debug] #7 00078710 in public CB_OnGameModeInit () at F:\MC-RP\pawno\include\fuckcleo.inc:226
+[13:40:49] [debug] #8 000671f0 in public PawnRakNet_OnGameModeInit () at F:\MC-RP\pawno\include\newsamp.inc:697
+[13:40:49] [debug] #9 0006529c in public PawnCmd_OnGameModeInit () at F:\MC-RP\pawno\include\Pawn.RakNet.inc:1029
+[13:40:49] [debug] #10 00062550 in public ReturnUser () at F:\MC-RP\pawno\include\Pawn.CMD.inc:125
+[13:40:49] [debug] #11 0005a748 in ?? () at F:\MC-RP\pawno\include\sscanf2.inc:211
+[13:40:49] [debug] #12 0002a1d8 in public WC_OnGameModeInit () at F:\MC-RP\pawno\include\YSI_Data\y_foreach\..\..\YSI_Coding\y_hooks\..\y_cgen\y_cgen.inc:127
+[13:40:49] [debug] #13 0003c770 in public Indirection_OnGameModeInit () at F:\MC-RP\pawno\include\weapon-config.inc:2139
+[13:40:49] [debug] #14 000253a0 in public ScriptInit_OnGameModeInit () at F:\MC-RP\pawno\include\YSI_Data\y_foreach\..\..\YSI_Coding\y_va\..\..\YSI_Core\y_core\..\..\indirection\indirection.inc:942
+[13:40:49] [debug] #15 00014328 in public SS_OnGameModeInit () at F:\MC-RP\pawno\include\YSI_Data\y_foreach\..\..\YSI_Core\y_core\y_scriptinit_impl.inc:366
+[13:40:49] [debug] #16 00011b44 in public FIXES_OnGameModeInit () at F:\MC-RP\pawno\include\dini2.inc:79
+[13:40:49] [debug] #17 00004d24 in public OnPlayerCommandReceived () at F:\MC-RP\pawno\include\fixes.inc:6698
+[13:40:49]  
+[13:40:49]  
+[13:40:49]  
+[13:40:49]  
+[13:40:49]  
+[13:40:49]  	  Gamemode loaded!
+[13:40:49]  
+[13:40:49]  
+[13:40:49]  
+[13:40:49]  
+[13:40:49]  
+[13:40:49] Number of vehicle models: 1
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[13:57:57] password = ""  (string)
+[13:57:57] 
+[13:57:57] Server Plugins
+[13:57:57] --------------
+[13:57:57]  Loading plugin: crashdetect
+[13:57:57]   CrashDetect plugin 4.19.4
+[13:57:57]   Loaded.
+[13:57:57]  Loading plugin: MapAndreas
+[13:57:57]   Loaded.
+[13:57:57]  Loading plugin: mysql
+[13:57:57]  >> plugin.mysql: R39-6 successfully loaded.
+[13:57:57]   Loaded.
+[13:57:57]  Loading plugin: SKY
+[13:57:57] 
+[13:57:57]  ===============================
+[13:57:57]    
+[13:57:57]    < SKY - 2.2.2 >
+[13:57:57]    
+[13:57:57]    (c) 2008 - Present | YSF Maintainers
+[13:57:57]    (c) 2015 | Oscar "Slice" Broman
+[13:57:57]    
+[13:57:57]    Server Version: 0.3.7 R2
+[13:57:57]    Operating System: Windows
+[13:57:57]    Built on: Jan 20 2020 at 22:21:16
+[13:57:57]    
+[13:57:57]  ===============================
+[13:57:57] 
+[13:57:57]   Loaded.
+[13:57:57]  Loading plugin: pawncmd
+[13:57:57] Pawn.CMD plugin v3.2.0 by urShadow has been loaded
+[13:57:57]   Loaded.
+[13:57:57]  Loading plugin: pawnraknet
+[13:57:57] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.4.1 | 2016 - 2020
+    |--------------------------------
+    | Author and maintainer: urShadow
+
+
+    | Compiled: Jun 18 2020 at 14:19:11
+    |--------------------------------------------------------------
+    | Forum thread: https://forum.sa-mp.com/showthread.php?t=640306
+    |--------------------------------------------------------------
+    | Repository: https://github.com/urShadow/Pawn.RakNet
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/urShadow/Pawn.RakNet/wiki
+
+[13:57:57]   Loaded.
+[13:57:57]  Loading plugin: sscanf
+[13:57:57] 
+
+[13:57:57]  ===============================
+
+[13:57:57]       sscanf plugin loaded.     
+
+[13:57:57]          Version:  2.8.3        
+
+[13:57:57]   (c) 2018 Alex "Y_Less" Cole  
+
+[13:57:57]  ===============================
+
+[13:57:57]   Loaded.
+[13:57:57]  Loading plugin: streamer
+[13:57:57] 
+
+*** Streamer Plugin v2.9.3 by Incognito loaded ***
+
+[13:57:57]   Loaded.
+[13:57:57]  Loaded 8 plugins.
+
+[13:57:57] 
+[13:57:57] Filterscripts
+[13:57:57] ---------------
+[13:57:57]   Loading filterscript 'fps.amx'...
+[13:57:57]   Loading filterscript 'campfire.amx'...
+[13:57:57]   Loaded 2 filterscripts.
+
+[13:57:57] *** fixes.inc warning: Server var `maxplayers` (200) < `MAX_PLAYERS` (1000), wasting memory.
+[13:57:57] ***
+[13:57:57] ***                    Disable this message with:
+[13:57:57] ***
+[13:57:57] ***                        #define FIXES_GetMaxPlayersMsg 0
+[13:57:57] ***
+[13:57:57]   Filterscript '../scriptfiles/callbackfix.amx' loaded.
+[13:57:57]  
+[13:57:57]  ======================================= 
+[13:57:57]  |                                     | 
+[13:57:57]  |    Optimising code, this may take   | 
+[13:57:57]  |        a little bit of time.        | 
+[13:57:57]  |                                     | 
+[13:57:57]  |            Please wait...           | 
+[13:57:57]  |                                     | 
+[13:57:57]  |=====================================| 
+[13:57:57]  |                                     | 
+[13:57:57]  | Note that these optimisations are   | 
+[13:57:57]  | designed to improve performance     | 
+[13:57:57]  | with the JIT plugin, which you are  | 
+[13:57:57]  | not currently using.  Get it here:  | 
+[13:57:57]  |                                     | 
+[13:57:57]  |      https://git.io/jit-plugin      | 
+[13:57:57]  |                                     | 
+[13:57:57]  ======================================= 
+[13:57:57]  
