@@ -86218,6 +86218,8 @@ CMD:buy( playerid, params[] ) {
 	} else return SendErrorMessage(playerid, "You are not close to the counter.");
 	return true;
 }
+
+//----------------- Inventory system fix and command varients By Priyanshu -----------------------------
 CMD:items( playerid, params[] ) {
 	new str[3000] = "Item\tQuantity";
 	new count=0;
@@ -86236,6 +86238,44 @@ CMD:items( playerid, params[] ) {
 
 	return true;
 }
+CMD:inv( playerid, params[] ) {
+	new str[3000] = "Item\tQuantity";
+	new count=0;
+	for( new i = 0; i != MAX_INVENTORY; i++ )
+	{
+		if( inventoryInfo[ playerid ][ i ][ invExists ] )
+		{
+			format(str, sizeof(str) , "%s\n%s\t%d\n", str, inventoryInfo[ playerid ][ i ][ invItem ], inventoryInfo[ playerid ][ i ][ invQuantity ]);
+			count++;
+		}
+	}
+	if(count == 0) return SendErrorMessage(playerid,"There's nothing in your inventory.");
+	new header[32];
+	format(header, 32, "Inventory {FCCA11}(%d/100)", count);
+	SPD(playerid, dialog_NEWINV, DIALOG_STYLE_TABLIST_HEADERS, header, str, "Close","");
+
+	return true;
+}
+CMD:inventory( playerid, params[] ) {
+	new str[3000] = "Item\tQuantity";
+	new count=0;
+	for( new i = 0; i != MAX_INVENTORY; i++ )
+	{
+		if( inventoryInfo[ playerid ][ i ][ invExists ] )
+		{
+			format(str, sizeof(str) , "%s\n%s\t%d\n", str, inventoryInfo[ playerid ][ i ][ invItem ], inventoryInfo[ playerid ][ i ][ invQuantity ]);
+			count++;
+		}
+	}
+	if(count == 0) return SendErrorMessage(playerid,"There's nothing in your inventory.");
+	new header[32];
+	format(header, 32, "Inventory {FCCA11}(%d/100)", count);
+	SPD(playerid, dialog_NEWINV, DIALOG_STYLE_TABLIST_HEADERS, header, str, "Close","");
+
+	return true;
+}
+//--------------------------------------------------------------------------------------------------------
+
 CMD:frisk( playerid, params[] ) {
 	if(dsys_info[ playerid ][ ds_b_w ]==true) return SendErrorMessage(playerid, "You cannot use this command right now.");
 	new id;
