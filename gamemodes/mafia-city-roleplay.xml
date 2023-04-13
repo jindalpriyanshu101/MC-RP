@@ -6806,6 +6806,8 @@
 		<member name="C:dialog_NEWINV" value="152">
 			<referrer name="pc_cmd_trunkitems"/>
 			<referrer name="pc_cmd_items"/>
+			<referrer name="pc_cmd_inv"/>
+			<referrer name="pc_cmd_inventory"/>
 			<referrer name="pc_cmd_frisk"/>
 			<referrer name="pc_cmd_storage"/>
 			<referrer name="pc_cmd_checkstorage"/>
@@ -9701,6 +9703,8 @@
 			<referrer name="GetBizItemModel"/>
 			<referrer name="pc_cmd_buy"/>
 			<referrer name="pc_cmd_items"/>
+			<referrer name="pc_cmd_inv"/>
+			<referrer name="pc_cmd_inventory"/>
 			<referrer name="pc_cmd_frisk"/>
 			<referrer name="pc_cmd_rob"/>
 			<referrer name="pc_cmd_use"/>
@@ -21483,6 +21487,8 @@
 			<referrer name="pc_cmd_checkinv"/>
 			<referrer name="pc_cmd_clearinv"/>
 			<referrer name="pc_cmd_items"/>
+			<referrer name="pc_cmd_inv"/>
+			<referrer name="pc_cmd_inventory"/>
 			<referrer name="pc_cmd_frisk"/>
 			<referrer name="pc_cmd_rob"/>
 			<referrer name="pc_cmd_use"/>
@@ -78327,6 +78333,8 @@
 			<referrer name="pc_cmd_sw"/>
 			<referrer name="pc_cmd_buy"/>
 			<referrer name="pc_cmd_items"/>
+			<referrer name="pc_cmd_inv"/>
+			<referrer name="pc_cmd_inventory"/>
 			<referrer name="pc_cmd_frisk"/>
 			<referrer name="pc_cmd_rob"/>
 			<referrer name="pc_cmd_use"/>
@@ -99248,6 +99256,8 @@
 			<referrer name="LoadVehicleDialog3"/>
 			<referrer name="pc_cmd_buy"/>
 			<referrer name="pc_cmd_items"/>
+			<referrer name="pc_cmd_inv"/>
+			<referrer name="pc_cmd_inventory"/>
 			<referrer name="pc_cmd_frisk"/>
 			<referrer name="pc_cmd_buyt"/>
 			<referrer name="pc_cmd_drink"/>
@@ -102812,6 +102822,8 @@
 			<referrer name="GetBizItemStock"/>
 			<referrer name="pc_cmd_buy"/>
 			<referrer name="pc_cmd_items"/>
+			<referrer name="pc_cmd_inv"/>
+			<referrer name="pc_cmd_inventory"/>
 			<referrer name="pc_cmd_frisk"/>
 			<referrer name="pc_cmd_rob"/>
 			<referrer name="pc_cmd_give"/>
@@ -117458,6 +117470,44 @@
 			<dependency name="VrataBankeSrusena"/>
 			<dependency name="VrataSefaBanke_1"/>
 			<dependency name="false"/>
+			<dependency name="true"/>
+			<param name="playerid">
+			</param>
+			<param name="params">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:pc_cmd_inv" syntax="pc_cmd_inv(playerid, params[])">
+			<attribute name="public"/>
+			<stacksize value="3043"/>
+			<dependency name="SendClientMessageEx"/>
+			<dependency name="acc_ShowPlayerDialog"/>
+			<dependency name="dialog_NEWINV"/>
+			<dependency name="format"/>
+			<dependency name="invExists"/>
+			<dependency name="invItem"/>
+			<dependency name="invQuantity"/>
+			<dependency name="inventoryInfo"/>
+			<dependency name="inventoryInfo"/>
+			<dependency name="true"/>
+			<param name="playerid">
+			</param>
+			<param name="params">
+				<paraminfo> [] </paraminfo>
+			</param>
+		</member>
+		<member name="M:pc_cmd_inventory" syntax="pc_cmd_inventory(playerid, params[])">
+			<attribute name="public"/>
+			<stacksize value="3043"/>
+			<dependency name="SendClientMessageEx"/>
+			<dependency name="acc_ShowPlayerDialog"/>
+			<dependency name="dialog_NEWINV"/>
+			<dependency name="format"/>
+			<dependency name="invExists"/>
+			<dependency name="invItem"/>
+			<dependency name="invQuantity"/>
+			<dependency name="inventoryInfo"/>
+			<dependency name="inventoryInfo"/>
 			<dependency name="true"/>
 			<param name="playerid">
 			</param>
