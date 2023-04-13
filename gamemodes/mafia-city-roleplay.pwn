@@ -66009,7 +66009,7 @@ public OnDialogResponse( playerid, dialogid, response, listitem, inputtext[])
 					SPD( playerid, dialog_factoryfish, DIALOG_STYLE_TABLIST_HEADERS, D_INFO_TEXT, "Name\tPrice\nTuna\t150$\nSwordfish\t4500$\nSalmon\t225$\nStingray\t300$\nMarlin\t5000$\nOctopus\t300$\nSturgeon\t300$", "Select", "Exit" );
 				}
 				case 1: {
-					SPD( playerid, dialog_factorymine, DIALOG_STYLE_TABLIST_HEADERS, D_INFO_TEXT, "Name\tPrice\nDiamond\t20000$\nTanzanite\t2000$\nCoal\t1000$", "Select", "Exit" );
+					SPD( playerid, dialog_factorymine, DIALOG_STYLE_TABLIST_HEADERS, D_INFO_TEXT, "Name\tPrice\nDiamond\t10000$\nTanzanite\t1000$\nCoal\t500$", "Select", "Exit" );
 				}
 				case 2:
 				{
@@ -66037,12 +66037,12 @@ public OnDialogResponse( playerid, dialogid, response, listitem, inputtext[])
 					if(!Inventory_HasItem(playerid, "Diamond" ))
 					{
 						SendErrorMessage(playerid, "You don't have Diamond in your inventory.");
-						SPD( playerid, dialog_factorymine, DIALOG_STYLE_TABLIST_HEADERS, D_INFO_TEXT, "Name\tPrice\nDiamond\t20000$\nTanzanite\t2000$\nCoal\t1000$", "Select", "Exit" );
+						SPD( playerid, dialog_factorymine, DIALOG_STYLE_TABLIST_HEADERS, D_INFO_TEXT, "Name\tPrice\nDiamond\t10000$\nTanzanite\t1000$\nCoal\t500$", "Select", "Exit" );
 						return 1;
 					}
 					ChosenItem[ playerid ] = Inventory_GetItemID( playerid, "Diamond" );
 					//SPD( playerid, dialog_factorysellfish, DSI, "Tuna", "Enter the quantity you want to sell to the factory:", "Sell", "Abort" );
-					new gPrice = 20000;
+					new gPrice = 10000;
 					new name[ 64 ];
 					format( name, sizeof( name ), "{FFFFFF}%s (%d)", inventoryInfo[ playerid ][ ChosenItem[ playerid ] ][ invItem ], inventoryInfo[ playerid ][ ChosenItem[ playerid ] ][ invQuantity ] );
 					new stringic[ 180 ];
@@ -66053,11 +66053,11 @@ public OnDialogResponse( playerid, dialogid, response, listitem, inputtext[])
 					if(!Inventory_HasItem(playerid, "Tanzanite" ))
 					{
 						SendErrorMessage(playerid, "You don't have Tanzanite in your inventory.");
-						SPD( playerid, dialog_factorymine, DIALOG_STYLE_TABLIST_HEADERS, D_INFO_TEXT, "Name\tPrice\nDiamond\t20000$\nTanzanite\t2000$\nCoal\t1000$", "Select", "Exit" );
+						SPD( playerid, dialog_factorymine, DIALOG_STYLE_TABLIST_HEADERS, D_INFO_TEXT, "Name\tPrice\nDiamond\t10000$\nTanzanite\t1000$\nCoal\t500$", "Select", "Exit" );
 						return 1;
 					}
 					ChosenItem[ playerid ] = Inventory_GetItemID( playerid, "Tanzanite" );
-					new gPrice = 2000;
+					new gPrice = 1000;
 					new name[ 64 ];
 					format( name, sizeof( name ), "{FFFFFF}%s (%d)", inventoryInfo[ playerid ][ ChosenItem[ playerid ] ][ invItem ], inventoryInfo[ playerid ][ ChosenItem[ playerid ] ][ invQuantity ] );
 					new stringic[ 180 ];
@@ -66068,11 +66068,11 @@ public OnDialogResponse( playerid, dialogid, response, listitem, inputtext[])
 					if(!Inventory_HasItem(playerid, "Coal" ))
 					{
 						SendErrorMessage(playerid, "You don't have coal in your inventory.");
-						SPD( playerid, dialog_factorymine, DIALOG_STYLE_TABLIST_HEADERS, D_INFO_TEXT, "Name\tPrice\nDiamond\t20000$\nTanzanite\t2000$\nCoal\t1000$", "Select", "Exit" );
+						SPD( playerid, dialog_factorymine, DIALOG_STYLE_TABLIST_HEADERS, D_INFO_TEXT, "Name\tPrice\nDiamond\t10000$\nTanzanite\t1000$\nCoal\t500$", "Select", "Exit" );
 						return 1;
 					}
 					ChosenItem[ playerid ] = Inventory_GetItemID( playerid, "Coal" );
-					new gPrice = 1000;
+					new gPrice = 500;
 					new name[ 64 ];
 					format( name, sizeof( name ), "{FFFFFF}%s (%d)", inventoryInfo[ playerid ][ ChosenItem[ playerid ] ][ invItem ], inventoryInfo[ playerid ][ ChosenItem[ playerid ] ][ invQuantity ] );
 					new stringic[ 180 ];
@@ -66085,7 +66085,7 @@ public OnDialogResponse( playerid, dialogid, response, listitem, inputtext[])
 	else if( dialogid == dialog_factoryminesell ) {
 		if( !response )
 		{
-			SPD( playerid, dialog_factorymine, DIALOG_STYLE_TABLIST_HEADERS, D_INFO_TEXT, "Name\tPrice\nDiamond\t20000$\nTanzanite\t2000$\nCoal\t1000$", "Select", "Exit" );
+			SPD( playerid, dialog_factorymine, DIALOG_STYLE_TABLIST_HEADERS, D_INFO_TEXT, "Name\tPrice\nDiamond\t10000$\nTanzanite\t1000$\nCoal\t500$", "Select", "Exit" );
 		}
 		if( response ) {
 

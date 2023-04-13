@@ -1596,9 +1596,9 @@ stock KreirajObjekte() {
 	abazal = CreateDynamicObjectEx(7914, -922.85150, 3278.45703, 12.43300,   0.00000, 0.00000, -93.11990, 500.0, 500.0);
 	SetDynamicObjectMaterialText(abazal, 0, "{FFFFFF}Credits", 130, "Ariel", 22, 1, 0x00000000, 0x00000000, 1);
 	abazal = CreateDynamicObjectEx(7914, -922.85150, 3278.45703, 10.32378,   0.00000, 0.00000, -93.11990, 500.0, 500.0);
-	SetDynamicObjectMaterialText(abazal, 0, "{FF0000}Owner:-Nakul,Viper,Eric,Sam and Satoru", 130, "Ariel", 22, 1, 0x00000000, 0x00000000, 1);
+	SetDynamicObjectMaterialText(abazal, 0, "{FF0000}Owners: Nakul,Viper,Eric,Sam and Satoru", 130, "Ariel", 22, 1, 0x00000000, 0x00000000, 1);
 	abazal = CreateDynamicObjectEx(7914, -922.85150, 3278.45703, 7.99100,   0.00000, 0.00000, -93.11990, 500.0, 500.0);
-	SetDynamicObjectMaterialText(abazal, 0, "{FF0000}Developer:-Bills", 130, "Ariel", 22, 1, 0x00000000, 0x00000000, 1);
+	SetDynamicObjectMaterialText(abazal, 0, "{FF0000}Developer: Priyanshu#6064", 130, "Ariel", 22, 1, 0x00000000, 0x00000000, 1);
     abazal = CreateDynamicObjectEx(7914, -922.85150, 3278.45703, 5.64045,   0.00000, 0.00000, -93.11990, 500.0, 500.0);
 	SetDynamicObjectMaterialText(abazal, 0, "{FF0000}\n{FFFFFF}Special Thanks to you guys who are playing in this server.", 130, "Ariel", 22, 1, 0x00000000, 0x00000000, 1);
 	abazal = CreateObject(19552, -1041.09961, 3281.58179, 2.42830,   0.00000, 0.00000, 0.00000, 500.0);
@@ -32693,6 +32693,9 @@ tmpobjid = CreateDynamicObject(18981, 1173.356079, -1372.620727, 12.376004, 0.00
 	tmpobjid = CreateObject(2251, 2125.048095, -1827.255371, 14.006921, 0.000000, 0.000000, 0.000000, 2000.00); 
 
 
+	// Rental near airport spawn
+	tmpobjid = CreateObject(4640, 1568.831542, -2264.869384, 14.246616, 0.000000, 0.000000, -179.999984, 2000.00); 
+	SetObjectMaterial(tmpobjid, 4, 1569, "adam_v_doort", "ws_guardhousedoor", 0x00000000);
 
 return 1;
 }
